@@ -121,3 +121,14 @@ git push -u origin main
 
 Commit `docs/PROTOCOL.md` (rewritten in your words) **before** the first `oncoeval score`.
 Commit the result files and the report after the runs; never edit result files by hand.
+
+## 8. Windows notes added on the first real run (4 Dec 2026, measured)
+
+- torch 2.11.0+cu128, transformers 5.26.0, bitsandbytes 0.50.2 all import and see the T400.
+  The cu128 wheels work with driver 596.36; cu126 was not needed.
+- transformers 5 pulls `kernels-community/liger-kernels` from the Hub on first load and fails with a Triton
+  import error. The scorer now passes `use_kernels=False`; nothing to do on your side.
+- The 0.5B model scores 10 prompts in 10 s on the T400 (FP16), so a 102-item × 4-rotation arm is ~7 min.
+- `scripts\run_gpu_arms.ps1` runs the five GPU arms in order and appends to `logs\gpu_arms.log`. It is
+  resumable: run it again after an interruption and finished items are skipped.
+- The venv used here lives at `C:\Users\karthik.s\oncoeval-venv` (outside the repo and outside OneDrive).

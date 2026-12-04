@@ -116,15 +116,17 @@ class HFScorer:
             use_cuda = torch.cuda.is_available() and device != "cpu"
             kwargs["dtype"] = torch.float16 if use_cuda else torch.float32
             kwargs["device_map"] = "auto" if use_cuda else None
+        # transformers >= 5 swaps in Hugging Face Hub kernels (e.g. liger) when the
+        # `kernels` package is present; those need Triton and fail on Windows.
+        kwargs["use_kernels"] = False
         try:
             self.model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
         except TypeError:
-            # transformers < 4.56 spells the dtype argument `torch_dtype`
+            # older transformers: no `use_kernels`, and dtype is spelled `torch_dtype`
+            kwargs.pop("use_kernels", None)
             if "dtype" in kwargs:
                 kwargs["torch_dtype"] = kwargs.pop("dtype")
-                self.model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
-            else:
-                raise
+            self.model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
         self.model.eval()
         self.device = next(self.model.parameters()).device
         self.letter_ids = [self._letter_token_ids(L) for L in LETTERS]

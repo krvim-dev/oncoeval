@@ -20,7 +20,7 @@ def cmd_prepare(a):
     n = data.write_jsonl(recs, a.out)
     stats = {"source": a.hf_id, "split": a.split, "n_source_rows": len(ds), "n_selected": n,
              "subjects": dict(Counter(r["subject"] for r in recs).most_common())}
-    Path(a.out).with_suffix(".stats.json").write_text(json.dumps(stats, indent=2))
+    Path(a.out).with_suffix(".stats.json").write_text(json.dumps(stats, indent=2), encoding="utf-8")
     print(json.dumps(stats, indent=2))
 
 

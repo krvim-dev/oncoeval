@@ -63,4 +63,8 @@ chat-templated prompt (`oncoeval/score.py`). `letter_mass` is reported as a form
 ## Deviations log
 | Date | Change | Reason |
 |---|---|---|
-| | | |
+| 2026-12-04 | Oncology subset is n = 102 items (validation split, 4,183 rows; 13 subjects, Pathology 32 / Surgery 22 / Radiology 8 / Medicine 8). | Keyword filter yield on the pre-registered split. 95% CIs will be about ±10 pp on accuracy. The train split yields 7,657 items; not used because the protocol pre-registers validation. Recorded before any model output was read. |
+| 2026-12-04 | Full-precision reference for the 1.5B model is FP32 on CPU, not FP16 on GPU. | FP16 weights (≈3.1 GB) exceed free VRAM on a 4 GB T400. The 0.5B model keeps FP16 on GPU. |
+| 2026-12-04 | Scorer passes `use_kernels=False` to `from_pretrained`. | transformers 5.26 auto-loads Hub kernels (liger) when the `kernels` package is present; they need Triton, absent on Windows. Plain PyTorch layers give the same logits. |
+| 2026-12-04 | Report and stats files written with explicit UTF-8. | Windows default codec (cp1252) cannot encode ± and α; a test failed. No numeric effect. |
+| 2026-12-04 | Smoke test: Qwen2.5-0.5B-Instruct, 10 items, 1 permutation, GPU: 10 s, mean letter mass 0.998. Output deleted before the pre-registered runs. | Format check per SETUP_WINDOWS §3. |

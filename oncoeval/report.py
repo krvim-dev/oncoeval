@@ -195,7 +195,7 @@ def build_report(result_files: list[str], outdir: str, n_splits: int = 200) -> P
         rows = read_jsonl(f)
         model_rows[rows[0]["model"]] = rows
     summaries = [summarise_model(r, n_splits=n_splits) for r in model_rows.values()]
-    (out / "summary.json").write_text(json.dumps(_jsonable(summaries), indent=2))
-    (out / "report.md").write_text(to_markdown(summaries))
+    (out / "summary.json").write_text(json.dumps(_jsonable(summaries), indent=2), encoding="utf-8")
+    (out / "report.md").write_text(to_markdown(summaries), encoding="utf-8")
     make_figures(model_rows, out)
     return out / "report.md"
