@@ -1,0 +1,3 @@
+{"id": "t1", "question": "Which tumour marker is most associated with hepatocellular carcinoma?", "options": ["CA-125", "Alpha-fetoprotein", "CEA", "PSA"], "answer_idx": 1, "subject": "Pathology", "topic": "Neoplasia"}
+{"id": "t2", "question": "Philadelphia chromosome is characteristic of which leukemia?", "options": ["AML", "ALL", "CML", "CLL"], "answer_idx": 2, "subject": "Medicine", "topic": "Hematology"}
+{"id": "t3", "question": "Most common site of metastasis for prostate cancer?", "options": ["Liver", "Lung", "Brain", "Bone"], "answer_idx": 3, "subject": "Surgery", "topic": "Urology"}

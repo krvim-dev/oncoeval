@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oncoeval"
+version = "0.1.0"
+description = "Calibration, position-bias robustness and conformal answer-or-refer evaluation of small local LLMs on oncology exam questions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+score = ["torch>=2.1", "transformers>=4.43", "accelerate>=0.30", "datasets>=2.18"]
+quant = ["bitsandbytes>=0.43"]
+inspect = ["inspect_ai>=0.3"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+oncoeval = "oncoeval.cli:main"
+
+[tool.setuptools]
+packages = ["oncoeval"]
