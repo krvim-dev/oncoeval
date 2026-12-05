@@ -13,10 +13,10 @@ Scope: Section 16 tasks 1–8 of the operating brief. Evidence labels used throu
 | alphaXiv (arXiv full text) | **Working** (connected mid-session) | Full text of 2611.16821 read; 2610.26937 and 2608.03854 retrieved |
 | PubMed, bioRxiv/medRxiv, ClinicalTrials.gov connectors | Available (loaded, not yet needed) | |
 | Web search | **Working** | Snippet-level only; no page fetch |
-| arxiv.org, semanticscholar, pubmed.gov, openalex, crossref, huggingface.co, kaggle, linkedin, ai-evaluation.org (direct HTTP) | **Blocked** (DNS-denied in this cloud session) | Use alphaXiv/Consensus instead; HF model downloads must run on your machine |
+| arxiv.org, semanticscholar, pubmed.gov, openalex, crossref, huggingface.co, kaggle, linkedin, ai-evaluation.org (direct HTTP) | **Blocked** (DNS-denied in the cloud environment used for the scan) | Use alphaXiv/Consensus instead; HF model downloads were run on the T400 desktop |
 | GitHub | **Read-only clones of public repos work**; GitHub API and push **blocked** | inspect_evals + 3 prior-work repos cloned and inspected |
-| Chrome / LinkedIn / Coursera | **Not reachable** | No browser tools are exposed to this cloud session and no computer is registered for Remote Control; the earlier session that read LinkedIn ran on your desktop |
-| Local compute here | 4 vCPU, 15 GB RAM, **no GPU**, Python 3.13 | Unit tests run; no model inference possible (no HF access) |
+| Chrome / LinkedIn / Coursera | **Not reachable** | Not available in the cloud environment; profile work was done separately on the desktop |
+| Local compute in the scan environment | 4 vCPU, 15 GB RAM, **no GPU**, Python 3.13 | Unit tests run; no model inference possible (no HF access) |
 
 ## Task 2 — Existing portfolio audit: OncoEval (`/home/user/oncoeval`)
 
@@ -148,7 +148,7 @@ Contribution statement (use in Q3/Q5): "Conformal wrappers deliver marginal cove
 | **Wed 10** | Submit application. Add results + figures to README. | Submission receipt |
 | **Thu 11** | Buffer. Register the Inspect task (P7) if time. | — |
 
-Everything that touches a model runs **on your machine**: this session cannot reach Hugging Face.
+Everything that touches a model runs on the T400 desktop; the scan environment could not reach Hugging Face.
 
 ### I. Career and application impact
 
