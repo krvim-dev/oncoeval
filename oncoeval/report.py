@@ -62,7 +62,7 @@ def _fmt(m: dict) -> str:
     return f"{m['est']:.3f} [{m['lo']:.3f}, {m['hi']:.3f}]"
 
 
-def to_markdown(summaries: list[dict]) -> str:
+def to_markdown(summaries: list[dict], precision: list[dict] | None = None) -> str:
     L = ["# OncoEval results", "",
          "Point estimates with 95% bootstrap CIs (2000 resamples over items).", "",
          "## Discrimination and calibration (original option order)", "",
@@ -122,8 +122,80 @@ def to_markdown(summaries: list[dict]) -> str:
                 cov = ", ".join(f"{k}:{v:.3f}" for k, v in r["coverage_by_rotation"].items())
                 L.append(f"| {s['model']} | {r['alpha']:.2f} | {r['decision_flip_rate']:.3f} ± {r['decision_flip_rate_sd']:.3f} | "
                          f"{r['mean_pairwise_jaccard']:.3f} | {cov} |")
+    L += precision_markdown(precision or [])
     L.append("")
     return "\n".join(L)
+
+
+REFERENCE_PRECISIONS = ("fp16", "fp32cpu", "fp32", "bf16")
+
+
+def precision_comparison(model_rows: dict[str, list[dict]], summaries: list[dict],
+                         n_boot: int = 2000, seed: int = 0) -> list[dict]:
+    """Pre-registered precision comparison: each quantised arm against the full-precision
+    reference of the same model family, paired on identical items (original option order).
+    Deltas are quantised minus reference with a joint percentile bootstrap over items."""
+    fams: dict[str, dict[str, str]] = {}
+    for name in model_rows:
+        fam, _, prec = name.rpartition("-")
+        fams.setdefault(fam, {})[prec] = name
+    fns = {"accuracy": metrics.accuracy, "brier": metrics.brier, "ece": metrics.ece}
+
+    def singleton(name: str) -> tuple[float, float]:
+        s = next(x for x in summaries if x["model"] == name)
+        c = next(c for c in s["conformal"]
+                 if abs(c["alpha"] - 0.10) < 1e-9 and c["score"].lower() == "lac" and not c["mondrian"])
+        return float(c["singleton_rate"]), float(c["singleton_rate_sd"])
+
+    out = []
+    for fam, arms in fams.items():
+        ref_prec = next((q for q in REFERENCE_PRECISIONS if q in arms), None)
+        if ref_prec is None:
+            continue
+        ref_name = arms[ref_prec]
+        ids_r, Pr, yr, _ = robustness.to_arrays(model_rows[ref_name], "shift0")
+        pos_r = {i: k for k, i in enumerate(ids_r)}
+        for prec, name in arms.items():
+            if prec == ref_prec:
+                continue
+            ids_q, Pq, _, _ = robustness.to_arrays(model_rows[name], "shift0")
+            pos_q = {i: k for k, i in enumerate(ids_q)}
+            common = [i for i in ids_q if i in pos_r]
+            a = np.array([pos_r[i] for i in common]); b = np.array([pos_q[i] for i in common])
+            PR, Y, PQ = Pr[a], yr[a], Pq[b]
+            n = len(common)
+            rng = np.random.default_rng(seed)
+            boots = {m: np.empty(n_boot) for m in fns}
+            for t in range(n_boot):
+                i = rng.integers(0, n, n)
+                for m, fn in fns.items():
+                    boots[m][t] = fn(PQ[i], Y[i]) - fn(PR[i], Y[i])
+            row = {"family": fam, "reference": ref_name, "model": name, "n": int(n),
+                   "argmax_agreement": float(np.mean(PQ.argmax(1) == PR.argmax(1)))}
+            for m, fn in fns.items():
+                lo, hi = np.quantile(boots[m], [0.025, 0.975])
+                row["d_" + m] = {"est": float(fn(PQ, Y) - fn(PR, Y)), "lo": float(lo), "hi": float(hi)}
+            sq, sdq = singleton(name); sr, sdr = singleton(ref_name)
+            row["singleton_rate_a0.10"] = {"reference": sr, "reference_sd": sdr, "model": sq, "model_sd": sdq,
+                                           "delta": sq - sr}
+            out.append(row)
+    return out
+
+
+def precision_markdown(rows: list[dict]) -> list[str]:
+    if not rows:
+        return []
+    L = ["", "## Precision comparison (quantised minus full-precision reference, paired on identical items)", "",
+         "Original option order; 95% CIs by joint percentile bootstrap over items (2000 resamples). "
+         "Singleton rate = share answered alone at α = 0.10 (LAC, marginal), mean over splits.", "",
+         "| Family | Reference | Quantised | n | Δ Accuracy | Δ Brier | Δ ECE | Same top answer | Singleton rate ref → quant |",
+         "|---|---|---|---|---|---|---|---|---|"]
+    for r in rows:
+        sg = r["singleton_rate_a0.10"]
+        L.append(f"| {r['family']} | {r['reference']} | {r['model']} | {r['n']} | {_fmt(r['d_accuracy'])} | "
+                 f"{_fmt(r['d_brier'])} | {_fmt(r['d_ece'])} | {r['argmax_agreement']:.3f} | "
+                 f"{sg['reference']:.3f} → {sg['model']:.3f} (Δ {sg['delta']:+.3f}) |")
+    return L
 
 
 def make_figures(model_rows: dict[str, list[dict]], outdir: Path, alphas=np.linspace(0.02, 0.4, 20)) -> list[str]:
@@ -195,7 +267,9 @@ def build_report(result_files: list[str], outdir: str, n_splits: int = 200) -> P
         rows = read_jsonl(f)
         model_rows[rows[0]["model"]] = rows
     summaries = [summarise_model(r, n_splits=n_splits) for r in model_rows.values()]
+    precision = precision_comparison(model_rows, summaries)
     (out / "summary.json").write_text(json.dumps(_jsonable(summaries), indent=2), encoding="utf-8")
-    (out / "report.md").write_text(to_markdown(summaries), encoding="utf-8")
+    (out / "precision_comparison.json").write_text(json.dumps(_jsonable(precision), indent=2), encoding="utf-8")
+    (out / "report.md").write_text(to_markdown(summaries, precision), encoding="utf-8")
     make_figures(model_rows, out)
     return out / "report.md"

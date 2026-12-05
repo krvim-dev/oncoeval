@@ -14,6 +14,14 @@ OncoEval measures these on the **oncology subset of MedMCQA** (Indian postgradua
 
 > **Status (4 Dec 2026):** harness built and unit-tested (24 tests). **No model has been run; there are no results.** Results will be added only after the pre-registered protocol in [`docs/PROTOCOL.md`](docs/PROTOCOL.md) is committed.
 
+## Results (4 Dec 2026, T400, 102 items, 7 arms)
+
+Verdicts on the nine pre-registered hypotheses are in [docs/RESULTS.md](docs/RESULTS.md); full tables in `report/report.md`.
+In one line: at 0.5B–3B, calibration fails (ECE 0.26–0.49), the 0.5B model answers by position (A on 66% of prompts),
+no confidence threshold ever beats referring everything, the conformal guarantee calibrated on one option order
+does not survive re-ordering, and NF4 quantisation changes the top answer on 17–61% of items while leaving accuracy
+within the CI.
+
 ## Prior work and what this adds
 
 Conformal prediction and calibration on medical MCQ with small or quantized models have been studied before and this project **replicates** them as a check, on oncology items: Ke et al. 2025 (*Mathematics*, 1–3B models), Mariya 2026 ([arXiv 2611.16821](https://arxiv.org/abs/2611.16821), 7B NF4 on MedMCQA validation), Tian Lu 2026 (DOI 10.54097/jceim.283, 4B models with per-subject calibration). Abstention benchmarks exist: MedAbstain (Machcha et al., EACL 2026) and MedQAbstain (Cocchieri et al., ACL 2026). Quantization effects on biomedical calibration are known to depend on the scoring rule (Rasmussen & Qin 2026, [arXiv 2608.03854](https://arxiv.org/abs/2608.03854)); certify-or-escalate between quantized and BF16 models has been done for 7–72B models (Lazem & Teahan 2026, [arXiv 2610.26937](https://arxiv.org/abs/2610.26937)).

@@ -1,0 +1,4538 @@
+[
+  {
+    "model": "qwen2.5-0.5b-fp16",
+    "n_items": 102,
+    "mean_letter_mass": 0.9983540084667891,
+    "single_order": {
+      "accuracy": {
+        "est": 0.4411764705882353,
+        "lo": 0.35294117647058826,
+        "hi": 0.5392156862745098
+      },
+      "brier": {
+        "est": 0.8006871690857595,
+        "lo": 0.6726663636541848,
+        "hi": 0.9216387368599946
+      },
+      "nll": {
+        "est": 1.6613550559244665,
+        "lo": 1.3578930394049553,
+        "hi": 1.9666957327873453
+      },
+      "ece": {
+        "est": 0.2587241392818544,
+        "lo": 0.18883683887234098,
+        "hi": 0.36282638066997897
+      },
+      "aurc": {
+        "est": 0.48193557834911854,
+        "lo": 0.34532504599468306,
+        "hi": 0.6134852176565152
+      }
+    },
+    "rotation": {
+      "available": true,
+      "n_rotations": 4,
+      "n_items": 102,
+      "consistency": 0.0784313725490196,
+      "accuracy_by_rotation": {
+        "0": 0.4411764705882353,
+        "1": 0.3333333333333333,
+        "2": 0.29411764705882354,
+        "3": 0.30392156862745096
+      },
+      "accuracy_range": 0.14705882352941174,
+      "predicted_position_share": {
+        "A": 0.6617647058823529,
+        "B": 0.0857843137254902,
+        "C": 0.08823529411764706,
+        "D": 0.1642156862745098
+      },
+      "position_bias_tvd": 0.4117647058823529
+    },
+    "rotation_averaged": {
+      "accuracy": {
+        "est": 0.4117647058823529,
+        "lo": 0.3235294117647059,
+        "hi": 0.5098039215686274
+      },
+      "brier": {
+        "est": 0.6901478395770304,
+        "lo": 0.6336471272765481,
+        "hi": 0.7485882066103637
+      },
+      "nll": {
+        "est": 1.2789244972360454,
+        "lo": 1.1664792815829834,
+        "hi": 1.4067840222561228
+      },
+      "ece": {
+        "est": 0.09036796882776682,
+        "lo": 0.061178043323920975,
+        "hi": 0.1910468950100006
+      },
+      "aurc": {
+        "est": 0.49418276385640647,
+        "lo": 0.366363790856505,
+        "hi": 0.6362716034660671
+      }
+    },
+    "conformal": [
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9837254901960785,
+        "coverage_sd": 0.024577162343956627,
+        "mean_set_size": 3.8331372549019616,
+        "mean_set_size_sd": 0.18248982844416964,
+        "singleton_rate": 0.020686274509803922,
+        "singleton_rate_sd": 0.02550508614872838,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.4492753623188405,
+        "singleton_accuracy_sd": 0.22834884433032354,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9167521367521366,
+          "ENT": 0.9525641025641025,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.9973333333333332,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9671092335382195,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 1.0,
+        "coverage_sd": 0.0,
+        "mean_set_size": 3.9701960784313726,
+        "mean_set_size_sd": 0.016282776072177742,
+        "singleton_rate": 0.0,
+        "singleton_rate_sd": 0.0,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": NaN,
+        "singleton_accuracy_sd": NaN,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 1.0,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9987254901960785,
+        "coverage_sd": 0.006814254458237312,
+        "mean_set_size": 3.986764705882353,
+        "mean_set_size_sd": 0.04384172978203143,
+        "singleton_rate": 0.001568627450980392,
+        "singleton_rate_sd": 0.008169673198431237,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.45833333333333337,
+        "singleton_accuracy_sd": 0.3608439182435161,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9979487179487179,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9956730769230769,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9251960784313726,
+        "coverage_sd": 0.05217593267770264,
+        "mean_set_size": 3.306470588235294,
+        "mean_set_size_sd": 0.24379504631128338,
+        "singleton_rate": 0.07098039215686275,
+        "singleton_rate_sd": 0.03353801059329459,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6481822190155523,
+        "singleton_accuracy_sd": 0.2403278729776781,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7118803418803419,
+          "ENT": 0.7392307692307692,
+          "Gynaecology & Obstetrics": 0.9927721088435375,
+          "Medicine": 0.9193095238095239,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9697986577181208,
+          "Pathology": 0.8825191573991884,
+          "Pediatrics": 0.9625468164794007,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9817028665778664
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9962745098039215,
+        "coverage_sd": 0.030464177789859177,
+        "mean_set_size": 3.954901960784314,
+        "mean_set_size_sd": 0.12478354962115548,
+        "singleton_rate": 9.80392156862745e-05,
+        "singleton_rate_sd": 0.001383013331339792,
+        "empty_rate": 0.000196078431372549,
+        "empty_rate_sd": 0.002766026662679584,
+        "singleton_accuracy": 1.0,
+        "singleton_accuracy_sd": 0.0,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9910256410256411,
+          "ENT": 0.9957264957264956,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.9990000000000001,
+          "Microbiology": 0.9837662337662337,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9963461538461539,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 0.9935391241923905,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9961103896103896
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9631372549019608,
+        "coverage_sd": 0.03527014436360376,
+        "mean_set_size": 3.6608823529411763,
+        "mean_set_size_sd": 0.17932117610138865,
+        "singleton_rate": 0.03705882352941176,
+        "singleton_rate_sd": 0.029528526403934396,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6523809523809524,
+        "singleton_accuracy_sd": 0.341067977538128,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9917948717948717,
+          "ENT": 0.9969230769230768,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9899328859060402,
+          "Pathology": 0.9476012306407042,
+          "Pediatrics": 0.99625468164794,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9141309385059385
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8284313725490197,
+        "coverage_sd": 0.07504324013042984,
+        "mean_set_size": 2.7336274509803924,
+        "mean_set_size_sd": 0.22398712597567982,
+        "singleton_rate": 0.12637254901960784,
+        "singleton_rate_sd": 0.04725032521974616,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6057129928894635,
+        "singleton_accuracy_sd": 0.16182309704911566,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.6013675213675214,
+          "ENT": 0.5835897435897435,
+          "Gynaecology & Obstetrics": 0.8516156462585035,
+          "Medicine": 0.8673095238095238,
+          "Microbiology": 0.8441558441558441,
+          "Ophthalmology": 0.540268456375839,
+          "Pathology": 0.7795295112524215,
+          "Pediatrics": 0.6629213483146067,
+          "Pharmacology": 0.9769881556683587,
+          "Radiology": 0.9619167264895908,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9149202949827949
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8337254901960784,
+        "coverage_sd": 0.09425969672537113,
+        "mean_set_size": 3.0029411764705882,
+        "mean_set_size_sd": 0.4691962664876682,
+        "singleton_rate": 0.02450980392156863,
+        "singleton_rate_sd": 0.04093063871597668,
+        "empty_rate": 0.018333333333333333,
+        "empty_rate_sd": 0.022276917503123817,
+        "singleton_accuracy": 0.46999698613622665,
+        "singleton_accuracy_sd": 0.3400863452951236,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.518034188034188,
+          "ENT": 0.7321367521367521,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.8915595238095239,
+          "Microbiology": 0.5454545454545454,
+          "Ophthalmology": 0.8389261744966443,
+          "Pathology": 0.8353820918933148,
+          "Pediatrics": 0.9616104868913857,
+          "Pharmacology": 0.9912013536379017,
+          "Radiology": 0.7837999521416608,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.8259567377067377
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9112745098039217,
+        "coverage_sd": 0.05206011593240846,
+        "mean_set_size": 3.3113725490196075,
+        "mean_set_size_sd": 0.21289242210798268,
+        "singleton_rate": 0.08676470588235294,
+        "singleton_rate_sd": 0.043775909557577826,
+        "empty_rate": 0.000392156862745098,
+        "empty_rate_sd": 0.0027450980392156863,
+        "singleton_accuracy": 0.5554950661011266,
+        "singleton_accuracy_sd": 0.2607708949234539,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9466666666666668,
+          "ENT": 0.9271794871794873,
+          "Gynaecology & Obstetrics": 0.91156462585034,
+          "Medicine": 0.8733333333333333,
+          "Microbiology": 0.9415584415584416,
+          "Ophthalmology": 0.8691275167785235,
+          "Pathology": 0.8959671074109928,
+          "Pediatrics": 0.949438202247191,
+          "Pharmacology": 0.9390862944162437,
+          "Radiology": 0.8948911222780569,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.8940833194583194
+        }
+      }
+    ],
+    "subject_counts": {
+      "Anaesthesia": 1,
+      "Dental": 5,
+      "ENT": 5,
+      "Gynaecology & Obstetrics": 6,
+      "Medicine": 8,
+      "Microbiology": 2,
+      "Ophthalmology": 2,
+      "Pathology": 32,
+      "Pediatrics": 3,
+      "Pharmacology": 6,
+      "Radiology": 8,
+      "Social & Preventive Medicine": 2,
+      "Surgery": 22
+    },
+    "dca": {
+      "thresholds": [
+        0.5,
+        0.52,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62,
+        0.64,
+        0.66,
+        0.68,
+        0.7,
+        0.72,
+        0.74,
+        0.76,
+        0.78,
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98
+      ],
+      "curves": [
+        {
+          "p_t": 0.5,
+          "answer_all": -0.13725490196078427,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.0980392156862745,
+          "conformal_singleton(a=0.10)": 0.0392156862745098
+        },
+        {
+          "p_t": 0.52,
+          "answer_all": -0.184640522875817,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.11601307189542492,
+          "conformal_singleton(a=0.10)": 0.03431372549019607
+        },
+        {
+          "p_t": 0.54,
+          "answer_all": -0.23614663256606994,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.17306052855924986,
+          "conformal_singleton(a=0.10)": 0.0289855072463768
+        },
+        {
+          "p_t": 0.56,
+          "answer_all": -0.29233511586452765,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.21033868092691632,
+          "conformal_singleton(a=0.10)": 0.023172905525846693
+        },
+        {
+          "p_t": 0.58,
+          "answer_all": -0.35387488328664785,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.2745098039215685,
+          "conformal_singleton(a=0.10)": 0.01680672268907564
+        },
+        {
+          "p_t": 0.6,
+          "answer_all": -0.4215686274509802,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.26470588235294107,
+          "conformal_singleton(a=0.10)": 0.009803921568627458
+        },
+        {
+          "p_t": 0.62,
+          "answer_all": -0.4963880288957687,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.31372549019607837,
+          "conformal_singleton(a=0.10)": 0.0020639834881320956
+        },
+        {
+          "p_t": 0.64,
+          "answer_all": -0.579520697167756,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.3529411764705883,
+          "conformal_singleton(a=0.10)": -0.006535947712418305
+        },
+        {
+          "p_t": 0.66,
+          "answer_all": -0.6724336793540946,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.3921568627450981,
+          "conformal_singleton(a=0.10)": -0.01614763552479817
+        },
+        {
+          "p_t": 0.68,
+          "answer_all": -0.7769607843137256,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.41176470588235314,
+          "conformal_singleton(a=0.10)": -0.02696078431372552
+        },
+        {
+          "p_t": 0.7,
+          "answer_all": -0.8954248366013069,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.4771241830065358,
+          "conformal_singleton(a=0.10)": -0.03921568627450979
+        },
+        {
+          "p_t": 0.72,
+          "answer_all": -1.0308123249299717,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.4509803921568628,
+          "conformal_singleton(a=0.10)": -0.053221288515406154
+        },
+        {
+          "p_t": 0.74,
+          "answer_all": -1.1870286576168927,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.526395173453997,
+          "conformal_singleton(a=0.10)": -0.06938159879336349
+        },
+        {
+          "p_t": 0.76,
+          "answer_all": -1.369281045751634,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.6339869281045754,
+          "conformal_singleton(a=0.10)": -0.08823529411764706
+        },
+        {
+          "p_t": 0.78,
+          "answer_all": -1.5846702317290553,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.6684491978609626,
+          "conformal_singleton(a=0.10)": -0.11051693404634584
+        },
+        {
+          "p_t": 0.8,
+          "answer_all": -1.8431372549019611,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7058823529411766,
+          "conformal_singleton(a=0.10)": -0.13725490196078438
+        },
+        {
+          "p_t": 0.82,
+          "answer_all": -2.159041394335511,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.8562091503267971,
+          "conformal_singleton(a=0.10)": -0.16993464052287577
+        },
+        {
+          "p_t": 0.84,
+          "answer_all": -2.55392156862745,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.9166666666666666,
+          "conformal_singleton(a=0.10)": -0.21078431372549017
+        },
+        {
+          "p_t": 0.86,
+          "answer_all": -3.0616246498599438,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.8683473389355741,
+          "conformal_singleton(a=0.10)": -0.2633053221288515
+        },
+        {
+          "p_t": 0.88,
+          "answer_all": -3.738562091503268,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7908496732026146,
+          "conformal_singleton(a=0.10)": -0.33333333333333337
+        },
+        {
+          "p_t": 0.9,
+          "answer_all": -4.686274509803922,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5294117647058825,
+          "conformal_singleton(a=0.10)": -0.431372549019608
+        },
+        {
+          "p_t": 0.92,
+          "answer_all": -6.107843137254905,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7647058823529418,
+          "conformal_singleton(a=0.10)": -0.57843137254902
+        },
+        {
+          "p_t": 0.94,
+          "answer_all": -8.477124183006527,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.1307189542483647,
+          "conformal_singleton(a=0.10)": -0.8235294117647051
+        },
+        {
+          "p_t": 0.96,
+          "answer_all": -13.21568627450979,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.7843137254901942,
+          "conformal_singleton(a=0.10)": -1.313725490196077
+        },
+        {
+          "p_t": 0.98,
+          "answer_all": -27.431372549019585,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.803921568627448,
+          "conformal_singleton(a=0.10)": -2.7843137254901933
+        }
+      ]
+    },
+    "dca_summary": [
+      {
+        "policy": "confidence>=p_t",
+        "useful_from": null,
+        "useful_to": null,
+        "n_thresholds_useful": 0
+      },
+      {
+        "policy": "conformal_singleton(a=0.10)",
+        "useful_from": 0.5,
+        "useful_to": 0.62,
+        "n_thresholds_useful": 7
+      }
+    ],
+    "stability": [
+      {
+        "available": true,
+        "alpha": 0.05,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.040392156862745096,
+        "decision_flip_rate_sd": 0.04688038063441389,
+        "mean_pairwise_jaccard": 0.9314733115468411,
+        "coverage_by_rotation": {
+          "0": 0.9798039215686276,
+          "1": 0.9894117647058824,
+          "2": 0.9798039215686275,
+          "3": 0.963529411764706
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.1,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.16666666666666663,
+        "decision_flip_rate_sd": 0.06829048928340392,
+        "mean_pairwise_jaccard": 0.7477805010893246,
+        "coverage_by_rotation": {
+          "0": 0.9266666666666667,
+          "1": 0.921764705882353,
+          "2": 0.8611764705882352,
+          "3": 0.8425490196078431
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.2,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.3309803921568627,
+        "decision_flip_rate_sd": 0.07243127700451249,
+        "mean_pairwise_jaccard": 0.5790795206971678,
+        "coverage_by_rotation": {
+          "0": 0.8301960784313727,
+          "1": 0.8243137254901961,
+          "2": 0.6984313725490198,
+          "3": 0.7009803921568627
+        }
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5-0.5b-int8",
+    "n_items": 102,
+    "mean_letter_mass": 0.9979461225467429,
+    "single_order": {
+      "accuracy": {
+        "est": 0.4411764705882353,
+        "lo": 0.35294117647058826,
+        "hi": 0.5394607843137241
+      },
+      "brier": {
+        "est": 0.8041320083125046,
+        "lo": 0.6684256417378572,
+        "hi": 0.9278755613027473
+      },
+      "nll": {
+        "est": 1.6784042228409,
+        "lo": 1.3367924042136574,
+        "hi": 1.998239696986494
+      },
+      "ece": {
+        "est": 0.29453767216112936,
+        "lo": 0.2178842401972231,
+        "hi": 0.39461628185119785
+      },
+      "aurc": {
+        "est": 0.4859300608641287,
+        "lo": 0.34586515674227125,
+        "hi": 0.6170877310093248
+      }
+    },
+    "rotation": {
+      "available": true,
+      "n_rotations": 4,
+      "n_items": 102,
+      "consistency": 0.058823529411764705,
+      "accuracy_by_rotation": {
+        "0": 0.4411764705882353,
+        "1": 0.30392156862745096,
+        "2": 0.27450980392156865,
+        "3": 0.2549019607843137
+      },
+      "accuracy_range": 0.18627450980392157,
+      "predicted_position_share": {
+        "A": 0.7377450980392157,
+        "B": 0.09313725490196079,
+        "C": 0.09558823529411764,
+        "D": 0.07352941176470588
+      },
+      "position_bias_tvd": 0.48774509803921573
+    },
+    "rotation_averaged": {
+      "accuracy": {
+        "est": 0.4019607843137255,
+        "lo": 0.3137254901960784,
+        "hi": 0.5
+      },
+      "brier": {
+        "est": 0.7025673545046534,
+        "lo": 0.6474648496874689,
+        "hi": 0.7563957922637957
+      },
+      "nll": {
+        "est": 1.301275047354516,
+        "lo": 1.1949802466487582,
+        "hi": 1.4141490020723024
+      },
+      "ece": {
+        "est": 0.05067580110958636,
+        "lo": 0.046356596728192936,
+        "hi": 0.1641457903458683
+      },
+      "aurc": {
+        "est": 0.4932151846077534,
+        "lo": 0.36247703920752505,
+        "hi": 0.635782081855315
+      }
+    },
+    "conformal": [
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9823529411764705,
+        "coverage_sd": 0.025790091054835113,
+        "mean_set_size": 3.8591176470588233,
+        "mean_set_size_sd": 0.18600679936971312,
+        "singleton_rate": 0.026764705882352944,
+        "singleton_rate_sd": 0.038780799420472085,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.3037180814354727,
+        "singleton_accuracy_sd": 0.20785868666563936,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 0.9096581196581196,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9228187919463087,
+          "Pathology": 0.9625590191542205,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.99,
+        "coverage_sd": 0.009801960588196091,
+        "mean_set_size": 3.9585294117647063,
+        "mean_set_size_sd": 0.0436765531127497,
+        "singleton_rate": 0.0,
+        "singleton_rate_sd": 0.0,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": NaN,
+        "singleton_accuracy_sd": NaN,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7942735042735042,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 1.0,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9981372549019608,
+        "coverage_sd": 0.007988241069621642,
+        "mean_set_size": 3.986960784313726,
+        "mean_set_size_sd": 0.04698840728381406,
+        "singleton_rate": 0.0027450980392156863,
+        "singleton_rate_sd": 0.011606783205449993,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.3055555555555555,
+        "singleton_accuracy_sd": 0.34381663215035113,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 0.998974358974359,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9765100671140939,
+          "Pathology": 0.9956730769230769,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.924607843137255,
+        "coverage_sd": 0.05276286237771685,
+        "mean_set_size": 3.291176470588235,
+        "mean_set_size_sd": 0.2330179941998365,
+        "singleton_rate": 0.10990196078431373,
+        "singleton_rate_sd": 0.045770665976130394,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.5643170521958402,
+        "singleton_accuracy_sd": 0.1771379718606657,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9367521367521368,
+          "ENT": 0.7648717948717949,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.9375714285714287,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.5,
+          "Pathology": 0.8614762029551117,
+          "Pediatrics": 0.901685393258427,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9921332001332002
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9640196078431373,
+        "coverage_sd": 0.059981334402793296,
+        "mean_set_size": 3.757156862745098,
+        "mean_set_size_sd": 0.3725215547151769,
+        "singleton_rate": 0.0006862745098039216,
+        "singleton_rate_sd": 0.003603524695978256,
+        "empty_rate": 0.0012745098039215685,
+        "empty_rate_sd": 0.0059076254490913055,
+        "singleton_accuracy": 0.5714285714285714,
+        "singleton_accuracy_sd": 0.4948716593053935,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7515384615384616,
+          "ENT": 0.961111111111111,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.9605833333333333,
+          "Microbiology": 0.8733766233766234,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9612605720088305,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9802372766122767
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9622549019607844,
+        "coverage_sd": 0.03566997580828705,
+        "mean_set_size": 3.666666666666666,
+        "mean_set_size_sd": 0.19241679098583678,
+        "singleton_rate": 0.04264705882352941,
+        "singleton_rate_sd": 0.04279891826722132,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.480443409247757,
+        "singleton_accuracy_sd": 0.3221681063731043,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 0.9969230769230768,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.8624161073825504,
+          "Pathology": 0.9466454066444392,
+          "Pediatrics": 0.9887640449438202,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9272616688866688
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8240196078431373,
+        "coverage_sd": 0.07799973136518573,
+        "mean_set_size": 2.6234313725490197,
+        "mean_set_size_sd": 0.31134697319271143,
+        "singleton_rate": 0.1953921568627451,
+        "singleton_rate_sd": 0.06861001178983171,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6174396758754175,
+        "singleton_accuracy_sd": 0.1276179456569644,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.615897435897436,
+          "ENT": 0.592991452991453,
+          "Gynaecology & Obstetrics": 0.9320578231292517,
+          "Medicine": 0.8768095238095236,
+          "Microbiology": 0.961038961038961,
+          "Ophthalmology": 0.5,
+          "Pathology": 0.739578699744528,
+          "Pediatrics": 0.649812734082397,
+          "Pharmacology": 1.0,
+          "Radiology": 0.9654821727686049,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9102759601509602
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8282352941176471,
+        "coverage_sd": 0.07162205902315207,
+        "mean_set_size": 2.682843137254902,
+        "mean_set_size_sd": 0.28537622630853327,
+        "singleton_rate": 0.04274509803921569,
+        "singleton_rate_sd": 0.03646004486013948,
+        "empty_rate": 0.045,
+        "empty_rate_sd": 0.04199913493918819,
+        "singleton_accuracy": 0.5983924780103124,
+        "singleton_accuracy_sd": 0.3549245602777371,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.4375213675213675,
+          "ENT": 0.6305982905982906,
+          "Gynaecology & Obstetrics": 0.9906462585034015,
+          "Medicine": 0.8797261904761905,
+          "Microbiology": 0.5032467532467533,
+          "Ophthalmology": 0.7248322147651006,
+          "Pathology": 0.7569768842268843,
+          "Pediatrics": 0.9213483146067416,
+          "Pharmacology": 1.0,
+          "Radiology": 0.9970686767169179,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.898999902874903
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9134313725490196,
+        "coverage_sd": 0.05388688724249982,
+        "mean_set_size": 3.2640196078431374,
+        "mean_set_size_sd": 0.2532744232786255,
+        "singleton_rate": 0.11862745098039217,
+        "singleton_rate_sd": 0.06261475432092457,
+        "empty_rate": 0.000784313725490196,
+        "empty_rate_sd": 0.0038423368514245923,
+        "singleton_accuracy": 0.6135014568764569,
+        "singleton_accuracy_sd": 0.22912974048605542,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.956923076923077,
+          "ENT": 0.9271794871794873,
+          "Gynaecology & Obstetrics": 0.9132653061224489,
+          "Medicine": 0.8733333333333333,
+          "Microbiology": 0.987012987012987,
+          "Ophthalmology": 0.8624161073825504,
+          "Pathology": 0.8882035266290298,
+          "Pediatrics": 0.947565543071161,
+          "Pharmacology": 0.9441624365482234,
+          "Radiology": 0.8999162479061977,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9058598831723832
+        }
+      }
+    ],
+    "subject_counts": {
+      "Anaesthesia": 1,
+      "Dental": 5,
+      "ENT": 5,
+      "Gynaecology & Obstetrics": 6,
+      "Medicine": 8,
+      "Microbiology": 2,
+      "Ophthalmology": 2,
+      "Pathology": 32,
+      "Pediatrics": 3,
+      "Pharmacology": 6,
+      "Radiology": 8,
+      "Social & Preventive Medicine": 2,
+      "Surgery": 22
+    },
+    "dca": {
+      "thresholds": [
+        0.5,
+        0.52,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62,
+        0.64,
+        0.66,
+        0.68,
+        0.7,
+        0.72,
+        0.74,
+        0.76,
+        0.78,
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98
+      ],
+      "curves": [
+        {
+          "p_t": 0.5,
+          "answer_all": -0.05882352941176472,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.0980392156862745,
+          "conformal_singleton(a=0.10)": 0.0392156862745098
+        },
+        {
+          "p_t": 0.52,
+          "answer_all": -0.10294117647058831,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.11601307189542492,
+          "conformal_singleton(a=0.10)": 0.032679738562091484
+        },
+        {
+          "p_t": 0.54,
+          "answer_all": -0.15089514066496168,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.1568627450980392,
+          "conformal_singleton(a=0.10)": 0.025575447570332477
+        },
+        {
+          "p_t": 0.56,
+          "answer_all": -0.20320855614973277,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.17647058823529427,
+          "conformal_singleton(a=0.10)": 0.017825311942958985
+        },
+        {
+          "p_t": 0.58,
+          "answer_all": -0.2605042016806721,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.19607843137254888,
+          "conformal_singleton(a=0.10)": 0.009337068160597595
+        },
+        {
+          "p_t": 0.6,
+          "answer_all": -0.32352941176470573,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.284313725490196,
+          "conformal_singleton(a=0.10)": 1.3877787807814457e-17
+        },
+        {
+          "p_t": 0.62,
+          "answer_all": -0.3931888544891641,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.3384932920536636,
+          "conformal_singleton(a=0.10)": -0.010319917440660464
+        },
+        {
+          "p_t": 0.64,
+          "answer_all": -0.47058823529411775,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.383442265795207,
+          "conformal_singleton(a=0.10)": -0.021786492374727684
+        },
+        {
+          "p_t": 0.66,
+          "answer_all": -0.5570934256055365,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.4475201845444061,
+          "conformal_singleton(a=0.10)": -0.03460207612456748
+        },
+        {
+          "p_t": 0.68,
+          "answer_all": -0.6544117647058826,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.4779411764705884,
+          "conformal_singleton(a=0.10)": -0.0490196078431373
+        },
+        {
+          "p_t": 0.7,
+          "answer_all": -0.764705882352941,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.48366013071895414,
+          "conformal_singleton(a=0.10)": -0.06535947712418297
+        },
+        {
+          "p_t": 0.72,
+          "answer_all": -0.8907563025210082,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5322128851540615,
+          "conformal_singleton(a=0.10)": -0.08403361344537813
+        },
+        {
+          "p_t": 0.74,
+          "answer_all": -1.0361990950226243,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5625942684766213,
+          "conformal_singleton(a=0.10)": -0.10558069381598789
+        },
+        {
+          "p_t": 0.76,
+          "answer_all": -1.2058823529411766,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.6568627450980393,
+          "conformal_singleton(a=0.10)": -0.13071895424836605
+        },
+        {
+          "p_t": 0.78,
+          "answer_all": -1.4064171122994655,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7682709447415331,
+          "conformal_singleton(a=0.10)": -0.16042780748663102
+        },
+        {
+          "p_t": 0.8,
+          "answer_all": -1.6470588235294121,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7450980392156864,
+          "conformal_singleton(a=0.10)": -0.19607843137254907
+        },
+        {
+          "p_t": 0.82,
+          "answer_all": -1.9411764705882346,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.708061002178649,
+          "conformal_singleton(a=0.10)": -0.23965141612200427
+        },
+        {
+          "p_t": 0.84,
+          "answer_all": -2.308823529411764,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.6715686274509803,
+          "conformal_singleton(a=0.10)": -0.2941176470588235
+        },
+        {
+          "p_t": 0.86,
+          "answer_all": -2.7815126050420167,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7086834733893557,
+          "conformal_singleton(a=0.10)": -0.36414565826330525
+        },
+        {
+          "p_t": 0.88,
+          "answer_all": -3.4117647058823533,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7712418300653596,
+          "conformal_singleton(a=0.10)": -0.4575163398692811
+        },
+        {
+          "p_t": 0.9,
+          "answer_all": -4.294117647058824,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.03921568627451,
+          "conformal_singleton(a=0.10)": -0.5882352941176472
+        },
+        {
+          "p_t": 0.92,
+          "answer_all": -5.617647058823533,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7254901960784319,
+          "conformal_singleton(a=0.10)": -0.7843137254901966
+        },
+        {
+          "p_t": 0.94,
+          "answer_all": -7.823529411764698,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.0718954248366002,
+          "conformal_singleton(a=0.10)": -1.1111111111111098
+        },
+        {
+          "p_t": 0.96,
+          "answer_all": -12.235294117647047,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.7647058823529393,
+          "conformal_singleton(a=0.10)": -1.7647058823529393
+        },
+        {
+          "p_t": 0.98,
+          "answer_all": -25.470588235294098,
+          "refer_all": 0.0,
+          "confidence>=p_t": -3.784313725490193,
+          "conformal_singleton(a=0.10)": -3.725490196078428
+        }
+      ]
+    },
+    "dca_summary": [
+      {
+        "policy": "confidence>=p_t",
+        "useful_from": null,
+        "useful_to": null,
+        "n_thresholds_useful": 0
+      },
+      {
+        "policy": "conformal_singleton(a=0.10)",
+        "useful_from": 0.5,
+        "useful_to": 0.58,
+        "n_thresholds_useful": 5
+      }
+    ],
+    "stability": [
+      {
+        "available": true,
+        "alpha": 0.05,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.047254901960784315,
+        "decision_flip_rate_sd": 0.059285441319769344,
+        "mean_pairwise_jaccard": 0.9507298474945536,
+        "coverage_by_rotation": {
+          "0": 0.9801960784313725,
+          "1": 0.9919607843137254,
+          "2": 0.9870588235294119,
+          "3": 0.969607843137255
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.1,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.22313725490196074,
+        "decision_flip_rate_sd": 0.08121435130174072,
+        "mean_pairwise_jaccard": 0.7442320261437908,
+        "coverage_by_rotation": {
+          "0": 0.9241176470588235,
+          "1": 0.8921568627450982,
+          "2": 0.865686274509804,
+          "3": 0.8398039215686276
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.2,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.3747058823529412,
+        "decision_flip_rate_sd": 0.07496737724439544,
+        "mean_pairwise_jaccard": 0.5610185185185185,
+        "coverage_by_rotation": {
+          "0": 0.8307843137254902,
+          "1": 0.7731372549019607,
+          "2": 0.6950980392156861,
+          "3": 0.6925490196078431
+        }
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5-0.5b-nf4",
+    "n_items": 102,
+    "mean_letter_mass": 0.9935337613780537,
+    "single_order": {
+      "accuracy": {
+        "est": 0.39215686274509803,
+        "lo": 0.30392156862745096,
+        "hi": 0.49019607843137253
+      },
+      "brier": {
+        "est": 0.8482138257821186,
+        "lo": 0.7370774174620892,
+        "hi": 0.9535006213149606
+      },
+      "nll": {
+        "est": 1.6777319612136152,
+        "lo": 1.4091408629841478,
+        "hi": 1.9438231780969806
+      },
+      "ece": {
+        "est": 0.2670222273558384,
+        "lo": 0.2070775545550935,
+        "hi": 0.3734978358807571
+      },
+      "aurc": {
+        "est": 0.5915980514010261,
+        "lo": 0.4630155542299367,
+        "hi": 0.7223418129697113
+      }
+    },
+    "rotation": {
+      "available": true,
+      "n_rotations": 4,
+      "n_items": 102,
+      "consistency": 0.08823529411764706,
+      "accuracy_by_rotation": {
+        "0": 0.39215686274509803,
+        "1": 0.3627450980392157,
+        "2": 0.3137254901960784,
+        "3": 0.3627450980392157
+      },
+      "accuracy_range": 0.0784313725490196,
+      "predicted_position_share": {
+        "A": 0.18137254901960784,
+        "B": 0.5049019607843137,
+        "C": 0.16666666666666666,
+        "D": 0.14705882352941177
+      },
+      "position_bias_tvd": 0.2549019607843137
+    },
+    "rotation_averaged": {
+      "accuracy": {
+        "est": 0.3627450980392157,
+        "lo": 0.27450980392156865,
+        "hi": 0.46078431372549017
+      },
+      "brier": {
+        "est": 0.711500757482865,
+        "lo": 0.6423875507970362,
+        "hi": 0.7816473831318833
+      },
+      "nll": {
+        "est": 1.3499830669171493,
+        "lo": 1.1980883213745066,
+        "hi": 1.5137244288237393
+      },
+      "ece": {
+        "est": 0.1018883543016576,
+        "lo": 0.07470587247066819,
+        "hi": 0.20963878063188277
+      },
+      "aurc": {
+        "est": 0.5406415050660563,
+        "lo": 0.4051365888994625,
+        "hi": 0.6724097763941814
+      }
+    },
+    "conformal": [
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9803921568627451,
+        "coverage_sd": 0.02821077366654541,
+        "mean_set_size": 3.746078431372549,
+        "mean_set_size_sd": 0.12563946392066241,
+        "singleton_rate": 0.0021568627450980395,
+        "singleton_rate_sd": 0.009360563342964714,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.10256410256410256,
+        "singleton_accuracy_sd": 0.15384615384615383,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7829914529914529,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9218537414965987,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9859568184223757,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.998730964467005,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 1.0,
+        "coverage_sd": 0.0,
+        "mean_set_size": 3.9393137254901958,
+        "mean_set_size_sd": 0.025908891622931318,
+        "singleton_rate": 0.0,
+        "singleton_rate_sd": 0.0,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": NaN,
+        "singleton_accuracy_sd": NaN,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 1.0,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9975490196078431,
+        "coverage_sd": 0.007578247467519762,
+        "mean_set_size": 3.9815686274509803,
+        "mean_set_size_sd": 0.044911806438338524,
+        "singleton_rate": 0.0002941176470588235,
+        "singleton_rate_sd": 0.002383381525714356,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.0,
+        "singleton_accuracy_sd": 0.0,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9928205128205128,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9982993197278912,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9935780885780886,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9245098039215688,
+        "coverage_sd": 0.050325736343963125,
+        "mean_set_size": 3.315098039215686,
+        "mean_set_size_sd": 0.19772358851392785,
+        "singleton_rate": 0.03803921568627451,
+        "singleton_rate_sd": 0.0323761057890985,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.4432564798071128,
+        "singleton_accuracy_sd": 0.3250542177229895,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.6176068376068377,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.819982993197279,
+          "Medicine": 0.99275,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.8959731543624161,
+          "Pathology": 0.8905127068279158,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.922419627749577,
+          "Radiology": 0.9538765254845656,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9934084942834943
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9822549019607842,
+        "coverage_sd": 0.05627134991469999,
+        "mean_set_size": 3.8423529411764705,
+        "mean_set_size_sd": 0.3013671271534434,
+        "singleton_rate": 0.0021568627450980395,
+        "singleton_rate_sd": 0.010336514002429178,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.725,
+        "singleton_accuracy_sd": 0.29825883613622134,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.957948717948718,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9744897959183674,
+          "Medicine": 0.9470238095238095,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9809225781743197,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.9898477157360406,
+          "Radiology": 0.9710935630533619,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9915843392718392
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9619607843137256,
+        "coverage_sd": 0.03655903254242777,
+        "mean_set_size": 3.5717647058823525,
+        "mean_set_size_sd": 0.16566527306276937,
+        "singleton_rate": 0.031862745098039214,
+        "singleton_rate_sd": 0.03271852273718675,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.630985680985681,
+        "singleton_accuracy_sd": 0.3626716013445212,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9876923076923078,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9957482993197279,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9429530201342282,
+          "Pathology": 0.9438742649034834,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.9991539763113367,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9202581862581863
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8291176470588235,
+        "coverage_sd": 0.07752856625244371,
+        "mean_set_size": 2.7590196078431375,
+        "mean_set_size_sd": 0.2239898079463028,
+        "singleton_rate": 0.12303921568627452,
+        "singleton_rate_sd": 0.054969758558837754,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6084239232989233,
+        "singleton_accuracy_sd": 0.2104662854989122,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.6013675213675214,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.6775510204081633,
+          "Medicine": 0.809,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.45302013422818793,
+          "Pathology": 0.8226062735209407,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.8071065989847716,
+          "Radiology": 0.6941971763579803,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9305266747141746
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8334313725490197,
+        "coverage_sd": 0.07015108372826946,
+        "mean_set_size": 2.7493137254901967,
+        "mean_set_size_sd": 0.2073883064450225,
+        "singleton_rate": 0.06137254901960784,
+        "singleton_rate_sd": 0.035256515917603266,
+        "empty_rate": 0.001568627450980392,
+        "empty_rate_sd": 0.0066087449201383194,
+        "singleton_accuracy": 0.6915526849037488,
+        "singleton_accuracy_sd": 0.2700488722181817,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7071794871794872,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.7752551020408163,
+          "Medicine": 0.6069285714285715,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9395973154362416,
+          "Pathology": 0.816650635978229,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.7704737732656513,
+          "Radiology": 0.7583393156257479,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9132170468420469
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9175490196078432,
+        "coverage_sd": 0.053205494855459265,
+        "mean_set_size": 3.3147058823529414,
+        "mean_set_size_sd": 0.2016249825851464,
+        "singleton_rate": 0.06862745098039216,
+        "singleton_rate_sd": 0.04362469698291567,
+        "empty_rate": 0.000588235294117647,
+        "empty_rate_sd": 0.0033448474723984274,
+        "singleton_accuracy": 0.5946438064859118,
+        "singleton_accuracy_sd": 0.2824704061054715,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9466666666666668,
+          "ENT": 0.9692307692307692,
+          "Gynaecology & Obstetrics": 0.9124149659863945,
+          "Medicine": 0.8908333333333333,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.8355704697986577,
+          "Pathology": 0.8906436368713845,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.9323181049069375,
+          "Radiology": 0.8810720268006699,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9049992576867578
+        }
+      }
+    ],
+    "subject_counts": {
+      "Anaesthesia": 1,
+      "Dental": 5,
+      "ENT": 5,
+      "Gynaecology & Obstetrics": 6,
+      "Medicine": 8,
+      "Microbiology": 2,
+      "Ophthalmology": 2,
+      "Pathology": 32,
+      "Pediatrics": 3,
+      "Pharmacology": 6,
+      "Radiology": 8,
+      "Social & Preventive Medicine": 2,
+      "Surgery": 22
+    },
+    "dca": {
+      "thresholds": [
+        0.5,
+        0.52,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62,
+        0.64,
+        0.66,
+        0.68,
+        0.7,
+        0.72,
+        0.74,
+        0.76,
+        0.78,
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98
+      ],
+      "curves": [
+        {
+          "p_t": 0.5,
+          "answer_all": -0.019607843137254888,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.05882352941176472,
+          "conformal_singleton(a=0.10)": -0.0196078431372549
+        },
+        {
+          "p_t": 0.52,
+          "answer_all": -0.06209150326797391,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.08660130718954251,
+          "conformal_singleton(a=0.10)": -0.02124183006535948
+        },
+        {
+          "p_t": 0.54,
+          "answer_all": -0.1082693947144075,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.17561807331628304,
+          "conformal_singleton(a=0.10)": -0.023017902813299233
+        },
+        {
+          "p_t": 0.56,
+          "answer_all": -0.1586452762923352,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.15864527629233516,
+          "conformal_singleton(a=0.10)": -0.024955436720142606
+        },
+        {
+          "p_t": 0.58,
+          "answer_all": -0.21381886087768426,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.15592903828197938,
+          "conformal_singleton(a=0.10)": -0.027077497665732954
+        },
+        {
+          "p_t": 0.6,
+          "answer_all": -0.2745098039215685,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.1862745098039215,
+          "conformal_singleton(a=0.10)": -0.02941176470588235
+        },
+        {
+          "p_t": 0.62,
+          "answer_all": -0.34158926728586164,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.1434468524251806,
+          "conformal_singleton(a=0.10)": -0.03199174406604747
+        },
+        {
+          "p_t": 0.64,
+          "answer_all": -0.41612200435729846,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.17647058823529416,
+          "conformal_singleton(a=0.10)": -0.034858387799564274
+        },
+        {
+          "p_t": 0.66,
+          "answer_all": -0.4994232987312573,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.18685121107266436,
+          "conformal_singleton(a=0.10)": -0.03806228373702422
+        },
+        {
+          "p_t": 0.68,
+          "answer_all": -0.5931372549019609,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.17401960784313733,
+          "conformal_singleton(a=0.10)": -0.04166666666666668
+        },
+        {
+          "p_t": 0.7,
+          "answer_all": -0.6993464052287579,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.15686274509803919,
+          "conformal_singleton(a=0.10)": -0.045751633986928095
+        },
+        {
+          "p_t": 0.72,
+          "answer_all": -0.8207282913165264,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.18487394957983191,
+          "conformal_singleton(a=0.10)": -0.050420168067226885
+        },
+        {
+          "p_t": 0.74,
+          "answer_all": -0.9607843137254899,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.18099547511312214,
+          "conformal_singleton(a=0.10)": -0.055806938159879325
+        },
+        {
+          "p_t": 0.76,
+          "answer_all": -1.1241830065359477,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.2124183006535948,
+          "conformal_singleton(a=0.10)": -0.062091503267973865
+        },
+        {
+          "p_t": 0.78,
+          "answer_all": -1.3172905525846703,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.269162210338681,
+          "conformal_singleton(a=0.10)": -0.06951871657754011
+        },
+        {
+          "p_t": 0.8,
+          "answer_all": -1.5490196078431375,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.31372549019607854,
+          "conformal_singleton(a=0.10)": -0.07843137254901962
+        },
+        {
+          "p_t": 0.82,
+          "answer_all": -1.8322440087145964,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.3681917211328975,
+          "conformal_singleton(a=0.10)": -0.08932461873638342
+        },
+        {
+          "p_t": 0.84,
+          "answer_all": -2.186274509803921,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.4362745098039215,
+          "conformal_singleton(a=0.10)": -0.10294117647058822
+        },
+        {
+          "p_t": 0.86,
+          "answer_all": -2.6414565826330527,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.42296918767506997,
+          "conformal_singleton(a=0.10)": -0.12044817927170867
+        },
+        {
+          "p_t": 0.88,
+          "answer_all": -3.2483660130718954,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5163398692810458,
+          "conformal_singleton(a=0.10)": -0.14379084967320263
+        },
+        {
+          "p_t": 0.9,
+          "answer_all": -4.098039215686275,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.6470588235294119,
+          "conformal_singleton(a=0.10)": -0.17647058823529416
+        },
+        {
+          "p_t": 0.92,
+          "answer_all": -5.372549019607846,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.43137254901960814,
+          "conformal_singleton(a=0.10)": -0.22549019607843152
+        },
+        {
+          "p_t": 0.94,
+          "answer_all": -7.496732026143783,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5947712418300647,
+          "conformal_singleton(a=0.10)": -0.3071895424836598
+        },
+        {
+          "p_t": 0.96,
+          "answer_all": -11.745098039215675,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.9215686274509794,
+          "conformal_singleton(a=0.10)": -0.4705882352941172
+        },
+        {
+          "p_t": 0.98,
+          "answer_all": -24.49019607843135,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.9607843137254893,
+          "conformal_singleton(a=0.10)": -0.9607843137254893
+        }
+      ]
+    },
+    "dca_summary": [
+      {
+        "policy": "confidence>=p_t",
+        "useful_from": null,
+        "useful_to": null,
+        "n_thresholds_useful": 0
+      },
+      {
+        "policy": "conformal_singleton(a=0.10)",
+        "useful_from": null,
+        "useful_to": null,
+        "n_thresholds_useful": 0
+      }
+    ],
+    "stability": [
+      {
+        "available": true,
+        "alpha": 0.05,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.01705882352941176,
+        "decision_flip_rate_sd": 0.02669188542244336,
+        "mean_pairwise_jaccard": 0.9166258169934642,
+        "coverage_by_rotation": {
+          "0": 0.9790196078431372,
+          "1": 0.9727450980392157,
+          "2": 0.9772549019607844,
+          "3": 0.9754901960784315
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.1,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.11196078431372548,
+        "decision_flip_rate_sd": 0.06528528468782589,
+        "mean_pairwise_jaccard": 0.7939787581699348,
+        "coverage_by_rotation": {
+          "0": 0.9245098039215689,
+          "1": 0.8727450980392157,
+          "2": 0.9268627450980391,
+          "3": 0.9494117647058822
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.2,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.28980392156862744,
+        "decision_flip_rate_sd": 0.08867342205275892,
+        "mean_pairwise_jaccard": 0.646865468409586,
+        "coverage_by_rotation": {
+          "0": 0.8303921568627449,
+          "1": 0.7654901960784312,
+          "2": 0.8094117647058825,
+          "3": 0.8486274509803923
+        }
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5-1.5b-fp32cpu",
+    "n_items": 102,
+    "mean_letter_mass": 0.9999917920139755,
+    "single_order": {
+      "accuracy": {
+        "est": 0.45098039215686275,
+        "lo": 0.35294117647058826,
+        "hi": 0.5392156862745098
+      },
+      "brier": {
+        "est": 1.0348392049363393,
+        "lo": 0.8651007725928287,
+        "hi": 1.207748445398542
+      },
+      "nll": {
+        "est": 3.6649502952474324,
+        "lo": 2.948739539798197,
+        "hi": 4.457071201859021
+      },
+      "ece": {
+        "est": 0.4924805242488715,
+        "lo": 0.40849873548994886,
+        "hi": 0.5962415430558221
+      },
+      "aurc": {
+        "est": 0.4227273139408615,
+        "lo": 0.30840966852128565,
+        "hi": 0.5524744046402099
+      }
+    },
+    "rotation": {
+      "available": true,
+      "n_rotations": 4,
+      "n_items": 102,
+      "consistency": 0.5196078431372549,
+      "accuracy_by_rotation": {
+        "0": 0.45098039215686275,
+        "1": 0.45098039215686275,
+        "2": 0.46078431372549017,
+        "3": 0.4019607843137255
+      },
+      "accuracy_range": 0.05882352941176466,
+      "predicted_position_share": {
+        "A": 0.29901960784313725,
+        "B": 0.22794117647058823,
+        "C": 0.21323529411764705,
+        "D": 0.25980392156862747
+      },
+      "position_bias_tvd": 0.05882352941176472
+    },
+    "rotation_averaged": {
+      "accuracy": {
+        "est": 0.4411764705882353,
+        "lo": 0.35294117647058826,
+        "hi": 0.5294117647058824
+      },
+      "brier": {
+        "est": 0.8272145177149213,
+        "lo": 0.686241245830193,
+        "hi": 0.9659252734664766
+      },
+      "nll": {
+        "est": 2.28549156980724,
+        "lo": 1.7672091682647213,
+        "hi": 2.867414094630342
+      },
+      "ece": {
+        "est": 0.3403227207830654,
+        "lo": 0.25589742430525586,
+        "hi": 0.43107630417791853
+      },
+      "aurc": {
+        "est": 0.40023964884146757,
+        "lo": 0.2835942778789763,
+        "hi": 0.5345240473984997
+      }
+    },
+    "conformal": [
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9836274509803923,
+        "coverage_sd": 0.02318186958116127,
+        "mean_set_size": 3.570098039215686,
+        "mean_set_size_sd": 0.28937308777641707,
+        "singleton_rate": 0.041960784313725484,
+        "singleton_rate_sd": 0.048785322478694854,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.7182453416149069,
+        "singleton_accuracy_sd": 0.10854913162651231,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9816239316239316,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9325680272108844,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9731543624161074,
+          "Pathology": 0.9716633481327754,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9902821206571207
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9895098039215686,
+        "coverage_sd": 0.01639073781267425,
+        "mean_set_size": 3.9587254901960787,
+        "mean_set_size_sd": 0.07902708814883745,
+        "singleton_rate": 0.0,
+        "singleton_rate_sd": 0.0,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": NaN,
+        "singleton_accuracy_sd": NaN,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9982993197278911,
+          "Medicine": 0.9990000000000001,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9966442953020134,
+          "Pathology": 0.9690923423626597,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.9966159052453469,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9991666666666668
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.998921568627451,
+        "coverage_sd": 0.006561307012451823,
+        "mean_set_size": 3.966666666666667,
+        "mean_set_size_sd": 0.07096847478766219,
+        "singleton_rate": 0.004313725490196079,
+        "singleton_rate_sd": 0.015334286114523256,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.9166666666666666,
+        "singleton_accuracy_sd": 0.161970885967925,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9982993197278911,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9963782051282051,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.921764705882353,
+        "coverage_sd": 0.05793412584420166,
+        "mean_set_size": 2.9469607843137253,
+        "mean_set_size_sd": 0.22698394833725172,
+        "singleton_rate": 0.14137254901960783,
+        "singleton_rate_sd": 0.07439593982960069,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.7770326815642218,
+        "singleton_accuracy_sd": 0.1532413185563891,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7895726495726494,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.8461734693877551,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.5335570469798657,
+          "Pathology": 0.9205234353494802,
+          "Pediatrics": 0.9082397003745318,
+          "Pharmacology": 0.9506768189509306,
+          "Radiology": 0.994376645130414,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9123292540792542
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9686274509803923,
+        "coverage_sd": 0.056557667066101776,
+        "mean_set_size": 3.779705882352941,
+        "mean_set_size_sd": 0.37765834639943,
+        "singleton_rate": 0.0033333333333333335,
+        "singleton_rate_sd": 0.012571976550517994,
+        "empty_rate": 0.0002941176470588235,
+        "empty_rate_sd": 0.002383381525714356,
+        "singleton_accuracy": 0.46458333333333335,
+        "singleton_accuracy_sd": 0.38105641715572186,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9622448979591837,
+          "Medicine": 0.9639880952380951,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9093959731543624,
+          "Pathology": 0.9516825536434669,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.9215736040609137,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9749959623709623
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.959607843137255,
+        "coverage_sd": 0.03728791107299549,
+        "mean_set_size": 3.535,
+        "mean_set_size_sd": 0.24344049322343417,
+        "singleton_rate": 0.06156862745098041,
+        "singleton_rate_sd": 0.058167584589380254,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.4790437549871512,
+        "singleton_accuracy_sd": 0.2813529543164437,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9938461538461539,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9957482993197279,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.8624161073825504,
+          "Pathology": 0.9511637044156394,
+          "Pediatrics": 0.9868913857677902,
+          "Pharmacology": 0.9991539763113367,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9130061327561327
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8315686274509804,
+        "coverage_sd": 0.07386693773658515,
+        "mean_set_size": 2.4326470588235294,
+        "mean_set_size_sd": 0.20505039655849636,
+        "singleton_rate": 0.29911764705882354,
+        "singleton_rate_sd": 0.06817772814034716,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6580521476969434,
+        "singleton_accuracy_sd": 0.11833378418829198,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.6141880341880341,
+          "ENT": 0.9871794871794872,
+          "Gynaecology & Obstetrics": 0.8461734693877551,
+          "Medicine": 0.9602857142857143,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.5,
+          "Pathology": 0.861652019463165,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.8139593908629441,
+          "Radiology": 0.7972361809045226,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.7844209956709958
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8340196078431373,
+        "coverage_sd": 0.06932079726523001,
+        "mean_set_size": 2.5975490196078432,
+        "mean_set_size_sd": 0.17214678495671723,
+        "singleton_rate": 0.08147058823529413,
+        "singleton_rate_sd": 0.046197072961097985,
+        "empty_rate": 0.036078431372549014,
+        "empty_rate_sd": 0.03324324620003567,
+        "singleton_accuracy": 0.752569031084656,
+        "singleton_accuracy_sd": 0.2151589752427342,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9948717948717949,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.771173469387755,
+          "Medicine": 0.7869999999999999,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.49328859060402686,
+          "Pathology": 0.7995212400258841,
+          "Pediatrics": 1.0,
+          "Pharmacology": 0.5330795262267344,
+          "Radiology": 0.9983249581239532,
+          "Social & Preventive Medicine": 0.9618055555555556,
+          "Surgery": 0.8473277347652348
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9184313725490197,
+        "coverage_sd": 0.0514099549493769,
+        "mean_set_size": 3.1575490196078433,
+        "mean_set_size_sd": 0.243622045941542,
+        "singleton_rate": 0.1438235294117647,
+        "singleton_rate_sd": 0.07350398253091224,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6065747826519885,
+        "singleton_accuracy_sd": 0.1834962285575308,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9466666666666668,
+          "ENT": 0.9692307692307692,
+          "Gynaecology & Obstetrics": 0.9498299319727891,
+          "Medicine": 0.8775,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.8624161073825504,
+          "Pathology": 0.9019265404358285,
+          "Pediatrics": 0.947565543071161,
+          "Pharmacology": 0.9373942470389172,
+          "Radiology": 0.8865159128978225,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9000477994227996
+        }
+      }
+    ],
+    "subject_counts": {
+      "Anaesthesia": 1,
+      "Dental": 5,
+      "ENT": 5,
+      "Gynaecology & Obstetrics": 6,
+      "Medicine": 8,
+      "Microbiology": 2,
+      "Ophthalmology": 2,
+      "Pathology": 32,
+      "Pediatrics": 3,
+      "Pharmacology": 6,
+      "Radiology": 8,
+      "Social & Preventive Medicine": 2,
+      "Surgery": 22
+    },
+    "dca": {
+      "thresholds": [
+        0.5,
+        0.52,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62,
+        0.64,
+        0.66,
+        0.68,
+        0.7,
+        0.72,
+        0.74,
+        0.76,
+        0.78,
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98
+      ],
+      "curves": [
+        {
+          "p_t": 0.5,
+          "answer_all": -0.05882352941176472,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.0784313725490196,
+          "conformal_singleton(a=0.10)": 0.13725490196078433
+        },
+        {
+          "p_t": 0.52,
+          "answer_all": -0.10294117647058831,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.1225490196078432,
+          "conformal_singleton(a=0.10)": 0.13562091503267973
+        },
+        {
+          "p_t": 0.54,
+          "answer_all": -0.15089514066496168,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.17050298380221657,
+          "conformal_singleton(a=0.10)": 0.13384484228473997
+        },
+        {
+          "p_t": 0.56,
+          "answer_all": -0.20320855614973277,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.24242424242424254,
+          "conformal_singleton(a=0.10)": 0.1319073083778966
+        },
+        {
+          "p_t": 0.58,
+          "answer_all": -0.2605042016806721,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.2997198879551819,
+          "conformal_singleton(a=0.10)": 0.12978524743230627
+        },
+        {
+          "p_t": 0.6,
+          "answer_all": -0.32352941176470573,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.3627450980392155,
+          "conformal_singleton(a=0.10)": 0.12745098039215685
+        },
+        {
+          "p_t": 0.62,
+          "answer_all": -0.3931888544891641,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.43240454076367385,
+          "conformal_singleton(a=0.10)": 0.12487100103199175
+        },
+        {
+          "p_t": 0.64,
+          "answer_all": -0.47058823529411775,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5294117647058825,
+          "conformal_singleton(a=0.10)": 0.12200435729847495
+        },
+        {
+          "p_t": 0.66,
+          "answer_all": -0.5570934256055365,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5974625144175318,
+          "conformal_singleton(a=0.10)": 0.11880046136101499
+        },
+        {
+          "p_t": 0.68,
+          "answer_all": -0.6544117647058826,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.6495098039215688,
+          "conformal_singleton(a=0.10)": 0.11519607843137253
+        },
+        {
+          "p_t": 0.7,
+          "answer_all": -0.764705882352941,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7516339869281043,
+          "conformal_singleton(a=0.10)": 0.11111111111111112
+        },
+        {
+          "p_t": 0.72,
+          "answer_all": -0.8907563025210082,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.8179271708683473,
+          "conformal_singleton(a=0.10)": 0.10644257703081234
+        },
+        {
+          "p_t": 0.74,
+          "answer_all": -1.0361990950226243,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.947209653092006,
+          "conformal_singleton(a=0.10)": 0.10105580693815988
+        },
+        {
+          "p_t": 0.76,
+          "answer_all": -1.2058823529411766,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.0980392156862746,
+          "conformal_singleton(a=0.10)": 0.09477124183006536
+        },
+        {
+          "p_t": 0.78,
+          "answer_all": -1.4064171122994655,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.2959001782531197,
+          "conformal_singleton(a=0.10)": 0.0873440285204991
+        },
+        {
+          "p_t": 0.8,
+          "answer_all": -1.6470588235294121,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.5294117647058827,
+          "conformal_singleton(a=0.10)": 0.07843137254901959
+        },
+        {
+          "p_t": 0.82,
+          "answer_all": -1.9411764705882346,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.7908496732026138,
+          "conformal_singleton(a=0.10)": 0.06753812636165579
+        },
+        {
+          "p_t": 0.84,
+          "answer_all": -2.308823529411764,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.0147058823529407,
+          "conformal_singleton(a=0.10)": 0.053921568627451
+        },
+        {
+          "p_t": 0.86,
+          "answer_all": -2.7815126050420167,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.4173669467787113,
+          "conformal_singleton(a=0.10)": 0.03641456582633054
+        },
+        {
+          "p_t": 0.88,
+          "answer_all": -3.4117647058823533,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.8104575163398695,
+          "conformal_singleton(a=0.10)": 0.013071895424836583
+        },
+        {
+          "p_t": 0.9,
+          "answer_all": -4.294117647058824,
+          "refer_all": 0.0,
+          "confidence>=p_t": -3.549019607843138,
+          "conformal_singleton(a=0.10)": -0.019607843137254943
+        },
+        {
+          "p_t": 0.92,
+          "answer_all": -5.617647058823533,
+          "refer_all": 0.0,
+          "confidence>=p_t": -4.627450980392161,
+          "conformal_singleton(a=0.10)": -0.0686274509803923
+        },
+        {
+          "p_t": 0.94,
+          "answer_all": -7.823529411764698,
+          "refer_all": 0.0,
+          "confidence>=p_t": -6.1372549019607785,
+          "conformal_singleton(a=0.10)": -0.1503267973856206
+        },
+        {
+          "p_t": 0.96,
+          "answer_all": -12.235294117647047,
+          "refer_all": 0.0,
+          "confidence>=p_t": -9.568627450980383,
+          "conformal_singleton(a=0.10)": -0.313725490196078
+        },
+        {
+          "p_t": 0.98,
+          "answer_all": -25.470588235294098,
+          "refer_all": 0.0,
+          "confidence>=p_t": -18.921568627450963,
+          "conformal_singleton(a=0.10)": -0.8039215686274501
+        }
+      ]
+    },
+    "dca_summary": [
+      {
+        "policy": "confidence>=p_t",
+        "useful_from": null,
+        "useful_to": null,
+        "n_thresholds_useful": 0
+      },
+      {
+        "policy": "conformal_singleton(a=0.10)",
+        "useful_from": 0.5,
+        "useful_to": 0.88,
+        "n_thresholds_useful": 20
+      }
+    ],
+    "stability": [
+      {
+        "available": true,
+        "alpha": 0.05,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.09333333333333332,
+        "decision_flip_rate_sd": 0.06615257375359856,
+        "mean_pairwise_jaccard": 0.9135620915032681,
+        "coverage_by_rotation": {
+          "0": 0.9794117647058823,
+          "1": 0.9590196078431374,
+          "2": 0.9701960784313727,
+          "3": 0.975686274509804
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.1,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.2296078431372549,
+        "decision_flip_rate_sd": 0.06967243619978472,
+        "mean_pairwise_jaccard": 0.8262881263616559,
+        "coverage_by_rotation": {
+          "0": 0.9258823529411767,
+          "1": 0.915686274509804,
+          "2": 0.8900000000000001,
+          "3": 0.9270588235294119
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.2,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.3976470588235294,
+        "decision_flip_rate_sd": 0.08587608536535545,
+        "mean_pairwise_jaccard": 0.752470043572985,
+        "coverage_by_rotation": {
+          "0": 0.8272549019607842,
+          "1": 0.8409803921568627,
+          "2": 0.8162745098039214,
+          "3": 0.863529411764706
+        }
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5-1.5b-int8",
+    "n_items": 102,
+    "mean_letter_mass": 0.9999867413716284,
+    "single_order": {
+      "accuracy": {
+        "est": 0.4411764705882353,
+        "lo": 0.3431372549019608,
+        "hi": 0.5392156862745098
+      },
+      "brier": {
+        "est": 1.0185320730292033,
+        "lo": 0.8522363020905026,
+        "hi": 1.2014915240938007
+      },
+      "nll": {
+        "est": 3.700868709062483,
+        "lo": 2.965465703398772,
+        "hi": 4.529515636052064
+      },
+      "ece": {
+        "est": 0.47638836332212364,
+        "lo": 0.3933104249573953,
+        "hi": 0.5855151397224849
+      },
+      "aurc": {
+        "est": 0.43189745149258857,
+        "lo": 0.3177339771029706,
+        "hi": 0.5624541212647288
+      }
+    },
+    "rotation": {
+      "available": true,
+      "n_rotations": 4,
+      "n_items": 102,
+      "consistency": 0.43137254901960786,
+      "accuracy_by_rotation": {
+        "0": 0.4411764705882353,
+        "1": 0.49019607843137253,
+        "2": 0.46078431372549017,
+        "3": 0.4019607843137255
+      },
+      "accuracy_range": 0.08823529411764702,
+      "predicted_position_share": {
+        "A": 0.2769607843137255,
+        "B": 0.23529411764705882,
+        "C": 0.2107843137254902,
+        "D": 0.2769607843137255
+      },
+      "position_bias_tvd": 0.053921568627451
+    },
+    "rotation_averaged": {
+      "accuracy": {
+        "est": 0.45098039215686275,
+        "lo": 0.3627450980392157,
+        "hi": 0.5392156862745098
+      },
+      "brier": {
+        "est": 0.8079842642604307,
+        "lo": 0.6777195326784938,
+        "hi": 0.943087367116454
+      },
+      "nll": {
+        "est": 2.1638790645648345,
+        "lo": 1.6582227506841587,
+        "hi": 2.7305249181138396
+      },
+      "ece": {
+        "est": 0.34794167208882976,
+        "lo": 0.26417450738834447,
+        "hi": 0.4387771031393842
+      },
+      "aurc": {
+        "est": 0.40748935865012303,
+        "lo": 0.2908162739755678,
+        "hi": 0.5428509969497513
+      }
+    },
+    "conformal": [
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9831372549019608,
+        "coverage_sd": 0.02541769478133146,
+        "mean_set_size": 3.594803921568628,
+        "mean_set_size_sd": 0.24090752978787677,
+        "singleton_rate": 0.037941176470588235,
+        "singleton_rate_sd": 0.04471609360506789,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.7198153899240856,
+        "singleton_accuracy_sd": 0.10845390968980739,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9987179487179487,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9325680272108844,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9638451008271056,
+          "Pediatrics": 0.9662921348314607,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9987026862026862
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9891176470588237,
+        "coverage_sd": 0.017504599274786547,
+        "mean_set_size": 3.970686274509804,
+        "mean_set_size_sd": 0.0764705253896172,
+        "singleton_rate": 0.0,
+        "singleton_rate_sd": 0.0,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": NaN,
+        "singleton_accuracy_sd": NaN,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9982993197278911,
+          "Medicine": 0.9990000000000001,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9966442953020134,
+          "Pathology": 0.9985714285714287,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.9983079526226734,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9991666666666668
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9983333333333334,
+        "coverage_sd": 0.008496669180260295,
+        "mean_set_size": 3.966372549019608,
+        "mean_set_size_sd": 0.06586535436635456,
+        "singleton_rate": 0.0042156862745098035,
+        "singleton_rate_sd": 0.014392410640493767,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.914021164021164,
+        "singleton_accuracy_sd": 0.16917777404134637,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9982993197278911,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.995224358974359,
+          "Pediatrics": 0.9943820224719101,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9251960784313726,
+        "coverage_sd": 0.056219399810320626,
+        "mean_set_size": 3.1074509803921564,
+        "mean_set_size_sd": 0.24439868852808597,
+        "singleton_rate": 0.13117647058823528,
+        "singleton_rate_sd": 0.07247982922153641,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.7313299627788793,
+        "singleton_accuracy_sd": 0.18196365263691605,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.874102564102564,
+          "ENT": 0.9957264957264956,
+          "Gynaecology & Obstetrics": 0.8461734693877551,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9664429530201343,
+          "Pathology": 0.9009224487457846,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 1.0,
+          "Radiology": 0.967408470926059,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9296591117216119
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9634313725490196,
+        "coverage_sd": 0.06127811754085016,
+        "mean_set_size": 3.773235294117647,
+        "mean_set_size_sd": 0.40976441079818765,
+        "singleton_rate": 0.004313725490196079,
+        "singleton_rate_sd": 0.018618160737990934,
+        "empty_rate": 0.000392156862745098,
+        "empty_rate_sd": 0.0033734608890363237,
+        "singleton_accuracy": 0.7863636363636364,
+        "singleton_accuracy_sd": 0.14937887931959076,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9563775510204081,
+          "Medicine": 0.9602380952380952,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.889261744966443,
+          "Pathology": 0.968032175104737,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.9375634517766497,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9721809163059163
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9600980392156864,
+        "coverage_sd": 0.035961954991956736,
+        "mean_set_size": 3.5832352941176477,
+        "mean_set_size_sd": 0.21969533883757947,
+        "singleton_rate": 0.06068627450980392,
+        "singleton_rate_sd": 0.053540453504582454,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.5630167351865465,
+        "singleton_accuracy_sd": 0.24850973288877962,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9958974358974358,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9957482993197279,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9473444508707667,
+          "Pediatrics": 0.947565543071161,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9112615023865024
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8316666666666667,
+        "coverage_sd": 0.07300538761304239,
+        "mean_set_size": 2.4812745098039217,
+        "mean_set_size_sd": 0.24496308049078966,
+        "singleton_rate": 0.29754901960784313,
+        "singleton_rate_sd": 0.06583791393405479,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6531259837569737,
+        "singleton_accuracy_sd": 0.11002857790482119,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7154700854700855,
+          "ENT": 0.8603418803418803,
+          "Gynaecology & Obstetrics": 0.8461734693877551,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.5536912751677853,
+          "Pathology": 0.8320180713679167,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.9725888324873097,
+          "Radiology": 0.7774228284278534,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.7826908646908646
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8339215686274511,
+        "coverage_sd": 0.07061301308046146,
+        "mean_set_size": 2.6068627450980393,
+        "mean_set_size_sd": 0.20937054378761308,
+        "singleton_rate": 0.08343137254901961,
+        "singleton_rate_sd": 0.046648435226007166,
+        "empty_rate": 0.03441176470588236,
+        "empty_rate_sd": 0.03236764371809588,
+        "singleton_accuracy": 0.80498712998713,
+        "singleton_accuracy_sd": 0.15775576462882476,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9782051282051282,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.8182823129251701,
+          "Medicine": 0.8749761904761906,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.5,
+          "Pathology": 0.7823684030967313,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.6939086294416245,
+          "Radiology": 0.9987437185929648,
+          "Social & Preventive Medicine": 0.7430555555555556,
+          "Surgery": 0.8511195124320124
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9194117647058825,
+        "coverage_sd": 0.05002075693717033,
+        "mean_set_size": 3.227549019607843,
+        "mean_set_size_sd": 0.22258916023934175,
+        "singleton_rate": 0.1319607843137255,
+        "singleton_rate_sd": 0.06020310363298096,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6172230337003064,
+        "singleton_accuracy_sd": 0.20097579725032552,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9517948717948719,
+          "ENT": 0.9671794871794871,
+          "Gynaecology & Obstetrics": 0.9498299319727891,
+          "Medicine": 0.8775,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.8758389261744967,
+          "Pathology": 0.9052852261902185,
+          "Pediatrics": 0.947565543071161,
+          "Pharmacology": 0.9390862944162437,
+          "Radiology": 0.8860971524288106,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.8972585261960262
+        }
+      }
+    ],
+    "subject_counts": {
+      "Anaesthesia": 1,
+      "Dental": 5,
+      "ENT": 5,
+      "Gynaecology & Obstetrics": 6,
+      "Medicine": 8,
+      "Microbiology": 2,
+      "Ophthalmology": 2,
+      "Pathology": 32,
+      "Pediatrics": 3,
+      "Pharmacology": 6,
+      "Radiology": 8,
+      "Social & Preventive Medicine": 2,
+      "Surgery": 22
+    },
+    "dca": {
+      "thresholds": [
+        0.5,
+        0.52,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62,
+        0.64,
+        0.66,
+        0.68,
+        0.7,
+        0.72,
+        0.74,
+        0.76,
+        0.78,
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98
+      ],
+      "curves": [
+        {
+          "p_t": 0.5,
+          "answer_all": -0.05882352941176472,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.019607843137254888,
+          "conformal_singleton(a=0.10)": 0.0784313725490196
+        },
+        {
+          "p_t": 0.52,
+          "answer_all": -0.10294117647058831,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.06045751633986929,
+          "conformal_singleton(a=0.10)": 0.07516339869281044
+        },
+        {
+          "p_t": 0.54,
+          "answer_all": -0.15089514066496168,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.1048593350383632,
+          "conformal_singleton(a=0.10)": 0.07161125319693094
+        },
+        {
+          "p_t": 0.56,
+          "answer_all": -0.20320855614973277,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.15329768270944755,
+          "conformal_singleton(a=0.10)": 0.06773618538324419
+        },
+        {
+          "p_t": 0.58,
+          "answer_all": -0.2605042016806721,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.1988795518207282,
+          "conformal_singleton(a=0.10)": 0.0634920634920635
+        },
+        {
+          "p_t": 0.6,
+          "answer_all": -0.32352941176470573,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.27450980392156854,
+          "conformal_singleton(a=0.10)": 0.05882352941176471
+        },
+        {
+          "p_t": 0.62,
+          "answer_all": -0.3931888544891641,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.304437564499484,
+          "conformal_singleton(a=0.10)": 0.05366357069143447
+        },
+        {
+          "p_t": 0.64,
+          "answer_all": -0.47058823529411775,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.3899782135076254,
+          "conformal_singleton(a=0.10)": 0.04793028322440086
+        },
+        {
+          "p_t": 0.66,
+          "answer_all": -0.5570934256055365,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.46366782006920426,
+          "conformal_singleton(a=0.10)": 0.04152249134948097
+        },
+        {
+          "p_t": 0.68,
+          "answer_all": -0.6544117647058826,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5465686274509807,
+          "conformal_singleton(a=0.10)": 0.034313725490196054
+        },
+        {
+          "p_t": 0.7,
+          "answer_all": -0.764705882352941,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.6405228758169933,
+          "conformal_singleton(a=0.10)": 0.02614379084967322
+        },
+        {
+          "p_t": 0.72,
+          "answer_all": -0.8907563025210082,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7478991596638654,
+          "conformal_singleton(a=0.10)": 0.01680672268907564
+        },
+        {
+          "p_t": 0.74,
+          "answer_all": -1.0361990950226243,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.8717948717948717,
+          "conformal_singleton(a=0.10)": 0.006033182503770759
+        },
+        {
+          "p_t": 0.76,
+          "answer_all": -1.2058823529411766,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.035947712418301,
+          "conformal_singleton(a=0.10)": -0.006535947712418319
+        },
+        {
+          "p_t": 0.78,
+          "answer_all": -1.4064171122994655,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.2067736185383247,
+          "conformal_singleton(a=0.10)": -0.021390374331550804
+        },
+        {
+          "p_t": 0.8,
+          "answer_all": -1.6470588235294121,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.4313725490196083,
+          "conformal_singleton(a=0.10)": -0.03921568627450983
+        },
+        {
+          "p_t": 0.82,
+          "answer_all": -1.9411764705882346,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.5925925925925921,
+          "conformal_singleton(a=0.10)": -0.06100217864923743
+        },
+        {
+          "p_t": 0.84,
+          "answer_all": -2.308823529411764,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.892156862745098,
+          "conformal_singleton(a=0.10)": -0.08823529411764702
+        },
+        {
+          "p_t": 0.86,
+          "answer_all": -2.7815126050420167,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.1568627450980387,
+          "conformal_singleton(a=0.10)": -0.12324929971988793
+        },
+        {
+          "p_t": 0.88,
+          "answer_all": -3.4117647058823533,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.6862745098039214,
+          "conformal_singleton(a=0.10)": -0.16993464052287585
+        },
+        {
+          "p_t": 0.9,
+          "answer_all": -4.294117647058824,
+          "refer_all": 0.0,
+          "confidence>=p_t": -3.3725490196078436,
+          "conformal_singleton(a=0.10)": -0.2352941176470589
+        },
+        {
+          "p_t": 0.92,
+          "answer_all": -5.617647058823533,
+          "refer_all": 0.0,
+          "confidence>=p_t": -4.176470588235297,
+          "conformal_singleton(a=0.10)": -0.3333333333333336
+        },
+        {
+          "p_t": 0.94,
+          "answer_all": -7.823529411764698,
+          "refer_all": 0.0,
+          "confidence>=p_t": -5.810457516339864,
+          "conformal_singleton(a=0.10)": -0.4967320261437902
+        },
+        {
+          "p_t": 0.96,
+          "answer_all": -12.235294117647047,
+          "refer_all": 0.0,
+          "confidence>=p_t": -8.607843137254894,
+          "conformal_singleton(a=0.10)": -0.823529411764705
+        },
+        {
+          "p_t": 0.98,
+          "answer_all": -25.470588235294098,
+          "refer_all": 0.0,
+          "confidence>=p_t": -15.05882352941175,
+          "conformal_singleton(a=0.10)": -1.8039215686274492
+        }
+      ]
+    },
+    "dca_summary": [
+      {
+        "policy": "confidence>=p_t",
+        "useful_from": null,
+        "useful_to": null,
+        "n_thresholds_useful": 0
+      },
+      {
+        "policy": "conformal_singleton(a=0.10)",
+        "useful_from": 0.5,
+        "useful_to": 0.74,
+        "n_thresholds_useful": 13
+      }
+    ],
+    "stability": [
+      {
+        "available": true,
+        "alpha": 0.05,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.07450980392156861,
+        "decision_flip_rate_sd": 0.05006723660707335,
+        "mean_pairwise_jaccard": 0.9194744008714598,
+        "coverage_by_rotation": {
+          "0": 0.979607843137255,
+          "1": 0.9694117647058824,
+          "2": 0.9862745098039215,
+          "3": 0.9847058823529412
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.1,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.1784313725490196,
+        "decision_flip_rate_sd": 0.062098382831816144,
+        "mean_pairwise_jaccard": 0.8594308278867102,
+        "coverage_by_rotation": {
+          "0": 0.926470588235294,
+          "1": 0.9515686274509805,
+          "2": 0.9282352941176473,
+          "3": 0.9600000000000002
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.2,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.36098039215686284,
+        "decision_flip_rate_sd": 0.09944463238229671,
+        "mean_pairwise_jaccard": 0.7631045751633987,
+        "coverage_by_rotation": {
+          "0": 0.8268627450980389,
+          "1": 0.8409803921568627,
+          "2": 0.822156862745098,
+          "3": 0.8427450980392157
+        }
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5-1.5b-nf4",
+    "n_items": 102,
+    "mean_letter_mass": 0.9998798930577237,
+    "single_order": {
+      "accuracy": {
+        "est": 0.4215686274509804,
+        "lo": 0.3333333333333333,
+        "hi": 0.5098039215686274
+      },
+      "brier": {
+        "est": 1.0024144446339545,
+        "lo": 0.8396452850043526,
+        "hi": 1.1724173852644677
+      },
+      "nll": {
+        "est": 2.914346413443823,
+        "lo": 2.3321347366287917,
+        "hi": 3.4847819225459573
+      },
+      "ece": {
+        "est": 0.4909697846073936,
+        "lo": 0.4061363861257688,
+        "hi": 0.5822802595130735
+      },
+      "aurc": {
+        "est": 0.43799061901188374,
+        "lo": 0.32027100266042113,
+        "hi": 0.5773313407234675
+      }
+    },
+    "rotation": {
+      "available": true,
+      "n_rotations": 4,
+      "n_items": 102,
+      "consistency": 0.4019607843137255,
+      "accuracy_by_rotation": {
+        "0": 0.4215686274509804,
+        "1": 0.4117647058823529,
+        "2": 0.4803921568627451,
+        "3": 0.37254901960784315
+      },
+      "accuracy_range": 0.10784313725490197,
+      "predicted_position_share": {
+        "A": 0.38235294117647056,
+        "B": 0.17401960784313725,
+        "C": 0.23039215686274508,
+        "D": 0.21323529411764705
+      },
+      "position_bias_tvd": 0.1323529411764706
+    },
+    "rotation_averaged": {
+      "accuracy": {
+        "est": 0.45098039215686275,
+        "lo": 0.3627450980392157,
+        "hi": 0.5392156862745098
+      },
+      "brier": {
+        "est": 0.8036255930361497,
+        "lo": 0.6771408702781613,
+        "hi": 0.9335457425095732
+      },
+      "nll": {
+        "est": 1.9616299798177166,
+        "lo": 1.5618659506106016,
+        "hi": 2.4275160653463494
+      },
+      "ece": {
+        "est": 0.2819684443715656,
+        "lo": 0.21768061334486397,
+        "hi": 0.3866008136246951
+      },
+      "aurc": {
+        "est": 0.4186186047111606,
+        "lo": 0.30352799962956895,
+        "hi": 0.5534798024495806
+      }
+    },
+    "conformal": [
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9825490196078432,
+        "coverage_sd": 0.025474354051489477,
+        "mean_set_size": 3.660686274509804,
+        "mean_set_size_sd": 0.28035922952143855,
+        "singleton_rate": 0.03666666666666667,
+        "singleton_rate_sd": 0.052988722295443706,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.8416685009905349,
+        "singleton_accuracy_sd": 0.21135964880040609,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9625370052204417,
+          "Pediatrics": 0.9719101123595506,
+          "Pharmacology": 0.9966159052453468,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9794842379842379
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.98921568627451,
+        "coverage_sd": 0.00975477879516296,
+        "mean_set_size": 3.9745098039215687,
+        "mean_set_size_sd": 0.026306682088232773,
+        "singleton_rate": 0.0,
+        "singleton_rate_sd": 0.0,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": NaN,
+        "singleton_accuracy_sd": NaN,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9653148200483728,
+          "Pediatrics": 1.0,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9986274509803921,
+        "coverage_sd": 0.006935191836795057,
+        "mean_set_size": 3.970392156862745,
+        "mean_set_size_sd": 0.06473528743619175,
+        "singleton_rate": 0.0032352941176470584,
+        "singleton_rate_sd": 0.012824413832906034,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.8388888888888888,
+        "singleton_accuracy_sd": 0.2355057599358516,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9956730769230769,
+          "Pediatrics": 0.9943820224719101,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9216666666666669,
+        "coverage_sd": 0.05814965314348332,
+        "mean_set_size": 2.8461764705882353,
+        "mean_set_size_sd": 0.24981421393516545,
+        "singleton_rate": 0.1697058823529412,
+        "singleton_rate_sd": 0.07181926298666474,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.7160623212571743,
+        "singleton_accuracy_sd": 0.16928789855300713,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 0.9982905982905984,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.9983333333333334,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.7583892617449665,
+          "Pathology": 0.8664974361294021,
+          "Pediatrics": 0.5608614232209739,
+          "Pharmacology": 0.8829103214890017,
+          "Radiology": 0.9889447236180904,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9520049672549673
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9544117647058825,
+        "coverage_sd": 0.06579410230788606,
+        "mean_set_size": 3.6691176470588234,
+        "mean_set_size_sd": 0.5059049147575614,
+        "singleton_rate": 0.00803921568627451,
+        "singleton_rate_sd": 0.02176293933830698,
+        "empty_rate": 0.0037254901960784314,
+        "empty_rate_sd": 0.014593031048109507,
+        "singleton_accuracy": 0.8852941176470589,
+        "singleton_accuracy_sd": 0.15954206863628267,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.985897435897436,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9413265306122449,
+          "Medicine": 0.9497380952380954,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.8288590604026845,
+          "Pathology": 0.9299050225874916,
+          "Pediatrics": 0.8913857677902622,
+          "Pharmacology": 0.9898477157360406,
+          "Radiology": 0.9943886097152428,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9622688977688978
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9618627450980393,
+        "coverage_sd": 0.03907806735168845,
+        "mean_set_size": 3.5897058823529413,
+        "mean_set_size_sd": 0.2837041301226924,
+        "singleton_rate": 0.06735294117647059,
+        "singleton_rate_sd": 0.05968575596899278,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.5656730935032822,
+        "singleton_accuracy_sd": 0.2693119661255641,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9194630872483222,
+          "Pathology": 0.9472749093227035,
+          "Pediatrics": 0.9344569288389514,
+          "Pharmacology": 0.9983079526226736,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9305449550449549
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8298039215686275,
+        "coverage_sd": 0.07270148261747439,
+        "mean_set_size": 2.4097058823529407,
+        "mean_set_size_sd": 0.18293600122978493,
+        "singleton_rate": 0.28911764705882353,
+        "singleton_rate_sd": 0.06634865037347903,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.5953014787322651,
+        "singleton_accuracy_sd": 0.10536246393204103,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 0.9703418803418804,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.9149523809523811,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.016778523489932886,
+          "Pathology": 0.7812648224668348,
+          "Pediatrics": 0.32209737827715357,
+          "Pharmacology": 0.8117597292724197,
+          "Radiology": 0.859595597032783,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.8424413086913088
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8317647058823531,
+        "coverage_sd": 0.07428655926445253,
+        "mean_set_size": 2.485294117647059,
+        "mean_set_size_sd": 0.2332076609993525,
+        "singleton_rate": 0.0961764705882353,
+        "singleton_rate_sd": 0.042035735698808696,
+        "empty_rate": 0.054901960784313725,
+        "empty_rate_sd": 0.04008833000051151,
+        "singleton_accuracy": 0.8096825032431093,
+        "singleton_accuracy_sd": 0.17696764549794755,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.8269230769230769,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.7995748299319728,
+          "Medicine": 0.8749761904761906,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.4865771812080537,
+          "Pathology": 0.8062236177994693,
+          "Pediatrics": 0.6451310861423222,
+          "Pharmacology": 0.8687817258883248,
+          "Radiology": 0.8198731754008135,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.8439869644244644
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9128431372549021,
+        "coverage_sd": 0.05544886911142783,
+        "mean_set_size": 3.163529411764706,
+        "mean_set_size_sd": 0.2789861912112893,
+        "singleton_rate": 0.14372549019607841,
+        "singleton_rate_sd": 0.06747235183545068,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6035756407024512,
+        "singleton_accuracy_sd": 0.19840225096737127,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.958974358974359,
+          "ENT": 0.9323076923076924,
+          "Gynaecology & Obstetrics": 0.9540816326530612,
+          "Medicine": 0.8754166666666666,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.7281879194630873,
+          "Pathology": 0.8944497936703819,
+          "Pediatrics": 0.895131086142322,
+          "Pharmacology": 0.9399323181049071,
+          "Radiology": 0.8793969849246231,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9097443598068599
+        }
+      }
+    ],
+    "subject_counts": {
+      "Anaesthesia": 1,
+      "Dental": 5,
+      "ENT": 5,
+      "Gynaecology & Obstetrics": 6,
+      "Medicine": 8,
+      "Microbiology": 2,
+      "Ophthalmology": 2,
+      "Pathology": 32,
+      "Pediatrics": 3,
+      "Pharmacology": 6,
+      "Radiology": 8,
+      "Social & Preventive Medicine": 2,
+      "Surgery": 22
+    },
+    "dca": {
+      "thresholds": [
+        0.5,
+        0.52,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62,
+        0.64,
+        0.66,
+        0.68,
+        0.7,
+        0.72,
+        0.74,
+        0.76,
+        0.78,
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98
+      ],
+      "curves": [
+        {
+          "p_t": 0.5,
+          "answer_all": -0.09803921568627455,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.05882352941176466,
+          "conformal_singleton(a=0.10)": 0.0784313725490196
+        },
+        {
+          "p_t": 0.52,
+          "answer_all": -0.14379084967320271,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.10130718954248369,
+          "conformal_singleton(a=0.10)": 0.06862745098039214
+        },
+        {
+          "p_t": 0.54,
+          "answer_all": -0.19352088661551586,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.14748508098891727,
+          "conformal_singleton(a=0.10)": 0.0579710144927536
+        },
+        {
+          "p_t": 0.56,
+          "answer_all": -0.24777183600713032,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.17290552584670243,
+          "conformal_singleton(a=0.10)": 0.046345811051693386
+        },
+        {
+          "p_t": 0.58,
+          "answer_all": -0.3071895424836601,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.22595704948646106,
+          "conformal_singleton(a=0.10)": 0.03361344537815128
+        },
+        {
+          "p_t": 0.6,
+          "answer_all": -0.3725490196078431,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.2843137254901959,
+          "conformal_singleton(a=0.10)": 0.019607843137254916
+        },
+        {
+          "p_t": 0.62,
+          "answer_all": -0.4447884416924665,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.348813209494324,
+          "conformal_singleton(a=0.10)": 0.004127966976264191
+        },
+        {
+          "p_t": 0.64,
+          "answer_all": -0.5250544662309369,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.42047930283224405,
+          "conformal_singleton(a=0.10)": -0.01307189542483661
+        },
+        {
+          "p_t": 0.66,
+          "answer_all": -0.6147635524798156,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5005767012687428,
+          "conformal_singleton(a=0.10)": -0.03229527104959634
+        },
+        {
+          "p_t": 0.68,
+          "answer_all": -0.7156862745098043,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5073529411764708,
+          "conformal_singleton(a=0.10)": -0.05392156862745104
+        },
+        {
+          "p_t": 0.7,
+          "answer_all": -0.8300653594771241,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.6013071895424835,
+          "conformal_singleton(a=0.10)": -0.07843137254901958
+        },
+        {
+          "p_t": 0.72,
+          "answer_all": -0.9607843137254903,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7086834733893557,
+          "conformal_singleton(a=0.10)": -0.10644257703081231
+        },
+        {
+          "p_t": 0.74,
+          "answer_all": -1.1116138763197587,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.8325791855203619,
+          "conformal_singleton(a=0.10)": -0.13876319758672698
+        },
+        {
+          "p_t": 0.76,
+          "answer_all": -1.2875816993464055,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.9771241830065363,
+          "conformal_singleton(a=0.10)": -0.17647058823529413
+        },
+        {
+          "p_t": 0.78,
+          "answer_all": -1.4955436720142607,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.14795008912656,
+          "conformal_singleton(a=0.10)": -0.22103386809269168
+        },
+        {
+          "p_t": 0.8,
+          "answer_all": -1.745098039215687,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.3529411764705888,
+          "conformal_singleton(a=0.10)": -0.27450980392156876
+        },
+        {
+          "p_t": 0.82,
+          "answer_all": -2.050108932461873,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.603485838779956,
+          "conformal_singleton(a=0.10)": -0.33986928104575154
+        },
+        {
+          "p_t": 0.84,
+          "answer_all": -2.4313725490196076,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.9362745098039211,
+          "conformal_singleton(a=0.10)": -0.42156862745098034
+        },
+        {
+          "p_t": 0.86,
+          "answer_all": -2.9215686274509802,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.3389355742296916,
+          "conformal_singleton(a=0.10)": -0.526610644257703
+        },
+        {
+          "p_t": 0.88,
+          "answer_all": -3.575163398692811,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.8758169934640527,
+          "conformal_singleton(a=0.10)": -0.6666666666666667
+        },
+        {
+          "p_t": 0.9,
+          "answer_all": -4.4901960784313735,
+          "refer_all": 0.0,
+          "confidence>=p_t": -3.6274509803921573,
+          "conformal_singleton(a=0.10)": -0.862745098039216
+        },
+        {
+          "p_t": 0.92,
+          "answer_all": -5.86274509803922,
+          "refer_all": 0.0,
+          "confidence>=p_t": -4.549019607843141,
+          "conformal_singleton(a=0.10)": -1.15686274509804
+        },
+        {
+          "p_t": 0.94,
+          "answer_all": -8.150326797385613,
+          "refer_all": 0.0,
+          "confidence>=p_t": -5.156862745098035,
+          "conformal_singleton(a=0.10)": -1.6470588235294101
+        },
+        {
+          "p_t": 0.96,
+          "answer_all": -12.72549019607842,
+          "refer_all": 0.0,
+          "confidence>=p_t": -7.1568627450980316,
+          "conformal_singleton(a=0.10)": -2.627450980392154
+        },
+        {
+          "p_t": 0.98,
+          "answer_all": -26.450980392156843,
+          "refer_all": 0.0,
+          "confidence>=p_t": -13.137254901960773,
+          "conformal_singleton(a=0.10)": -5.568627450980387
+        }
+      ]
+    },
+    "dca_summary": [
+      {
+        "policy": "confidence>=p_t",
+        "useful_from": null,
+        "useful_to": null,
+        "n_thresholds_useful": 0
+      },
+      {
+        "policy": "conformal_singleton(a=0.10)",
+        "useful_from": 0.5,
+        "useful_to": 0.62,
+        "n_thresholds_useful": 7
+      }
+    ],
+    "stability": [
+      {
+        "available": true,
+        "alpha": 0.05,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.0892156862745098,
+        "decision_flip_rate_sd": 0.07849874557288622,
+        "mean_pairwise_jaccard": 0.9108850762527234,
+        "coverage_by_rotation": {
+          "0": 0.981372549019608,
+          "1": 0.9674509803921569,
+          "2": 0.9894117647058823,
+          "3": 0.9741176470588238
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.1,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.29686274509803917,
+        "decision_flip_rate_sd": 0.06943613175929901,
+        "mean_pairwise_jaccard": 0.7764760348583877,
+        "coverage_by_rotation": {
+          "0": 0.924705882352941,
+          "1": 0.816078431372549,
+          "2": 0.909607843137255,
+          "3": 0.8684313725490198
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.2,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.38450980392156864,
+        "decision_flip_rate_sd": 0.05620956832189921,
+        "mean_pairwise_jaccard": 0.7289950980392159,
+        "coverage_by_rotation": {
+          "0": 0.8249019607843138,
+          "1": 0.7605882352941177,
+          "2": 0.8570588235294117,
+          "3": 0.7654901960784314
+        }
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5-3b-nf4",
+    "n_items": 102,
+    "mean_letter_mass": 0.9995023345184672,
+    "single_order": {
+      "accuracy": {
+        "est": 0.5490196078431373,
+        "lo": 0.45098039215686275,
+        "hi": 0.6470588235294118
+      },
+      "brier": {
+        "est": 0.8645676587723341,
+        "lo": 0.6775287841025502,
+        "hi": 1.0457696594629786
+      },
+      "nll": {
+        "est": 5.659417287246534,
+        "lo": 4.205099437206274,
+        "hi": 7.202936676259032
+      },
+      "ece": {
+        "est": 0.42624905468889734,
+        "lo": 0.338129230206558,
+        "hi": 0.5246746091818519
+      },
+      "aurc": {
+        "est": 0.3479652257045757,
+        "lo": 0.22295297509212236,
+        "hi": 0.47734537374596886
+      }
+    },
+    "rotation": {
+      "available": true,
+      "n_rotations": 4,
+      "n_items": 102,
+      "consistency": 0.4411764705882353,
+      "accuracy_by_rotation": {
+        "0": 0.5490196078431373,
+        "1": 0.5490196078431373,
+        "2": 0.5392156862745098,
+        "3": 0.4411764705882353
+      },
+      "accuracy_range": 0.10784313725490202,
+      "predicted_position_share": {
+        "A": 0.2647058823529412,
+        "B": 0.2426470588235294,
+        "C": 0.27205882352941174,
+        "D": 0.22058823529411764
+      },
+      "position_bias_tvd": 0.036764705882352935
+    },
+    "rotation_averaged": {
+      "accuracy": {
+        "est": 0.5098039215686274,
+        "lo": 0.4117647058823529,
+        "hi": 0.6078431372549019
+      },
+      "brier": {
+        "est": 0.6856609229838423,
+        "lo": 0.5436662663283143,
+        "hi": 0.8258694106691804
+      },
+      "nll": {
+        "est": 3.049263645608712,
+        "lo": 2.109585533470642,
+        "hi": 4.1248038254766
+      },
+      "ece": {
+        "est": 0.27499076126413313,
+        "lo": 0.19753398058696725,
+        "hi": 0.3648233415787599
+      },
+      "aurc": {
+        "est": 0.29467202482203836,
+        "lo": 0.19676143142279362,
+        "hi": 0.4138642683123339
+      }
+    },
+    "conformal": [
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9809803921568628,
+        "coverage_sd": 0.02813640088886378,
+        "mean_set_size": 3.8173529411764706,
+        "mean_set_size_sd": 0.27761948392479824,
+        "singleton_rate": 0.017941176470588235,
+        "singleton_rate_sd": 0.04905008856265821,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.7325484280029734,
+        "singleton_accuracy_sd": 0.18873679903510657,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9705128205128205,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 0.9865771812080537,
+          "Pathology": 0.9896450021641584,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9776411435786436
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9881372549019608,
+        "coverage_sd": 0.018383071881365846,
+        "mean_set_size": 3.9534313725490198,
+        "mean_set_size_sd": 0.19801434031308704,
+        "singleton_rate": 0.0002941176470588235,
+        "singleton_rate_sd": 0.0023833815257143566,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 1.0,
+        "singleton_accuracy_sd": 0.0,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.9914166666666666,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.9690660551179129,
+          "Pediatrics": 0.9765917602996255,
+          "Pharmacology": 0.9867174280879865,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9988750000000001
+        }
+      },
+      {
+        "alpha": 0.05,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.996078431372549,
+        "coverage_sd": 0.010188534162169876,
+        "mean_set_size": 3.968529411764706,
+        "mean_set_size_sd": 0.06611355033478425,
+        "singleton_rate": 0.0019607843137254897,
+        "singleton_rate_sd": 0.012087086280331326,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.4523809523809524,
+        "singleton_accuracy_sd": 0.3342165170546017,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 1.0,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 1.0,
+          "Ophthalmology": 1.0,
+          "Pathology": 0.995224358974359,
+          "Pediatrics": 0.947565543071161,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 1.0
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9265686274509803,
+        "coverage_sd": 0.053912566093405855,
+        "mean_set_size": 2.947549019607843,
+        "mean_set_size_sd": 0.3372317451010256,
+        "singleton_rate": 0.18549019607843134,
+        "singleton_rate_sd": 0.09961170287411499,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.7437492492666843,
+        "singleton_accuracy_sd": 0.15029366170242106,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7895726495726496,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.9908333333333335,
+          "Microbiology": 0.935064935064935,
+          "Ophthalmology": 0.6812080536912751,
+          "Pathology": 0.9267978105485847,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.9902707275803722,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.8992468850593852
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.9290196078431373,
+        "coverage_sd": 0.04691809021627462,
+        "mean_set_size": 2.872549019607843,
+        "mean_set_size_sd": 0.3189395153567185,
+        "singleton_rate": 0.029117647058823533,
+        "singleton_rate_sd": 0.03185761648016062,
+        "empty_rate": 0.005686274509803921,
+        "empty_rate_sd": 0.014083564523808264,
+        "singleton_accuracy": 0.5778625954198472,
+        "singleton_accuracy_sd": 0.37013277738221195,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9592307692307693,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 0.8869404761904762,
+          "Microbiology": 0.9707792207792207,
+          "Ophthalmology": 0.6879194630872483,
+          "Pathology": 0.9267296155641744,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.7813874788494078,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9623388555888556
+        }
+      },
+      {
+        "alpha": 0.1,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9617647058823531,
+        "coverage_sd": 0.03866028265319677,
+        "mean_set_size": 3.604019607843137,
+        "mean_set_size_sd": 0.24373501393220487,
+        "singleton_rate": 0.06754901960784314,
+        "singleton_rate_sd": 0.07003315247233541,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.44212858397641003,
+        "singleton_accuracy_sd": 0.24878440821933726,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.9938461538461539,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 1.0,
+          "Medicine": 1.0,
+          "Microbiology": 0.9805194805194806,
+          "Ophthalmology": 0.9093959731543624,
+          "Pathology": 0.9467193955854947,
+          "Pediatrics": 0.947565543071161,
+          "Pharmacology": 1.0,
+          "Radiology": 1.0,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9332753357753358
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8328431372549021,
+        "coverage_sd": 0.06898889412430956,
+        "mean_set_size": 2.122450980392157,
+        "mean_set_size_sd": 0.29790049338665986,
+        "singleton_rate": 0.43382352941176466,
+        "singleton_rate_sd": 0.10158182781962383,
+        "empty_rate": 0.0,
+        "empty_rate_sd": 0.0,
+        "singleton_accuracy": 0.6989442751625785,
+        "singleton_accuracy_sd": 0.08965148851753987,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7507692307692306,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.8850340136054422,
+          "Medicine": 0.8781071428571429,
+          "Microbiology": 0.5064935064935064,
+          "Ophthalmology": 0.5,
+          "Pathology": 0.8347373513784118,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.8434856175972927,
+          "Radiology": 0.9974874371859297,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.7769520687645687
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "aps",
+        "n_splits": 200,
+        "mondrian": false,
+        "coverage": 0.8341176470588236,
+        "coverage_sd": 0.07071992074049915,
+        "mean_set_size": 2.383627450980392,
+        "mean_set_size_sd": 0.1917620744436319,
+        "singleton_rate": 0.10225490196078432,
+        "singleton_rate_sd": 0.03930761284443351,
+        "empty_rate": 0.0646078431372549,
+        "empty_rate_sd": 0.05089727387105134,
+        "singleton_accuracy": 0.6138798248094731,
+        "singleton_accuracy_sd": 0.20127756960210527,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.7831623931623932,
+          "ENT": 1.0,
+          "Gynaecology & Obstetrics": 0.9389455782312925,
+          "Medicine": 0.7874166666666668,
+          "Microbiology": 0.5032467532467533,
+          "Ophthalmology": 0.5,
+          "Pathology": 0.8247596270903159,
+          "Pediatrics": 0.6722846441947565,
+          "Pharmacology": 0.6608291032148901,
+          "Radiology": 0.9438143096434555,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.8793567474192474
+        }
+      },
+      {
+        "alpha": 0.2,
+        "score": "lac",
+        "n_splits": 200,
+        "mondrian": true,
+        "coverage": 0.9136274509803922,
+        "coverage_sd": 0.04819293134159464,
+        "mean_set_size": 3.090098039215687,
+        "mean_set_size_sd": 0.27985068724427986,
+        "singleton_rate": 0.2150980392156863,
+        "singleton_rate_sd": 0.08017450210733086,
+        "empty_rate": 0.004313725490196078,
+        "empty_rate_sd": 0.01346532134383482,
+        "singleton_accuracy": 0.681229308896298,
+        "singleton_accuracy_sd": 0.13687705184746782,
+        "group_coverage": {
+          "Anaesthesia": 1.0,
+          "Dental": 0.925128205128205,
+          "ENT": 0.9333333333333333,
+          "Gynaecology & Obstetrics": 0.9345238095238096,
+          "Medicine": 0.90625,
+          "Microbiology": 0.8311688311688312,
+          "Ophthalmology": 0.8624161073825504,
+          "Pathology": 0.8943876333934384,
+          "Pediatrics": 0.947565543071161,
+          "Pharmacology": 0.9221658206429781,
+          "Radiology": 0.878140703517588,
+          "Social & Preventive Medicine": 1.0,
+          "Surgery": 0.9160640262515263
+        }
+      }
+    ],
+    "subject_counts": {
+      "Anaesthesia": 1,
+      "Dental": 5,
+      "ENT": 5,
+      "Gynaecology & Obstetrics": 6,
+      "Medicine": 8,
+      "Microbiology": 2,
+      "Ophthalmology": 2,
+      "Pathology": 32,
+      "Pediatrics": 3,
+      "Pharmacology": 6,
+      "Radiology": 8,
+      "Social & Preventive Medicine": 2,
+      "Surgery": 22
+    },
+    "dca": {
+      "thresholds": [
+        0.5,
+        0.52,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62,
+        0.64,
+        0.66,
+        0.68,
+        0.7,
+        0.72,
+        0.74,
+        0.76,
+        0.78,
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98
+      ],
+      "curves": [
+        {
+          "p_t": 0.5,
+          "answer_all": 0.019607843137254888,
+          "refer_all": 0.0,
+          "confidence>=p_t": 0.019607843137254888,
+          "conformal_singleton(a=0.10)": 0.11764705882352942
+        },
+        {
+          "p_t": 0.52,
+          "answer_all": -0.021241830065359513,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.021241830065359513,
+          "conformal_singleton(a=0.10)": 0.10947712418300654
+        },
+        {
+          "p_t": 0.54,
+          "answer_all": -0.06564364876385342,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.06564364876385342,
+          "conformal_singleton(a=0.10)": 0.10059676044330776
+        },
+        {
+          "p_t": 0.56,
+          "answer_all": -0.11408199643493777,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.11408199643493777,
+          "conformal_singleton(a=0.10)": 0.0909090909090909
+        },
+        {
+          "p_t": 0.58,
+          "answer_all": -0.1671335200746964,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.1671335200746964,
+          "conformal_singleton(a=0.10)": 0.08029878618113917
+        },
+        {
+          "p_t": 0.6,
+          "answer_all": -0.22549019607843124,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.22549019607843124,
+          "conformal_singleton(a=0.10)": 0.06862745098039219
+        },
+        {
+          "p_t": 0.62,
+          "answer_all": -0.2899896800825593,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.2899896800825593,
+          "conformal_singleton(a=0.10)": 0.05572755417956657
+        },
+        {
+          "p_t": 0.64,
+          "answer_all": -0.3616557734204794,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.3616557734204794,
+          "conformal_singleton(a=0.10)": 0.04139433551198257
+        },
+        {
+          "p_t": 0.66,
+          "answer_all": -0.44175317185697816,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.44175317185697816,
+          "conformal_singleton(a=0.10)": 0.025374855824682796
+        },
+        {
+          "p_t": 0.68,
+          "answer_all": -0.5318627450980393,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.4485294117647062,
+          "conformal_singleton(a=0.10)": 0.007352941176470562
+        },
+        {
+          "p_t": 0.7,
+          "answer_all": -0.6339869281045749,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.5424836601307188,
+          "conformal_singleton(a=0.10)": -0.013071895424836555
+        },
+        {
+          "p_t": 0.72,
+          "answer_all": -0.7507002801120446,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.649859943977591,
+          "conformal_singleton(a=0.10)": -0.036414565826330514
+        },
+        {
+          "p_t": 0.74,
+          "answer_all": -0.8853695324283557,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.7375565610859727,
+          "conformal_singleton(a=0.10)": -0.0633484162895927
+        },
+        {
+          "p_t": 0.76,
+          "answer_all": -1.042483660130719,
+          "refer_all": 0.0,
+          "confidence>=p_t": -0.8137254901960784,
+          "conformal_singleton(a=0.10)": -0.09477124183006536
+        },
+        {
+          "p_t": 0.78,
+          "answer_all": -1.2281639928698753,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.0089126559714796,
+          "conformal_singleton(a=0.10)": -0.13190730837789666
+        },
+        {
+          "p_t": 0.8,
+          "answer_all": -1.4509803921568631,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.1960784313725494,
+          "conformal_singleton(a=0.10)": -0.1764705882352942
+        },
+        {
+          "p_t": 0.82,
+          "answer_all": -1.723311546840958,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.4248366013071891,
+          "conformal_singleton(a=0.10)": -0.23093681917211317
+        },
+        {
+          "p_t": 0.84,
+          "answer_all": -2.0637254901960778,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.7107843137254897,
+          "conformal_singleton(a=0.10)": -0.2990196078431372
+        },
+        {
+          "p_t": 0.86,
+          "answer_all": -2.501400560224089,
+          "refer_all": 0.0,
+          "confidence>=p_t": -1.9579831932773109,
+          "conformal_singleton(a=0.10)": -0.38655462184873945
+        },
+        {
+          "p_t": 0.88,
+          "answer_all": -3.084967320261438,
+          "refer_all": 0.0,
+          "confidence>=p_t": -2.4248366013071894,
+          "conformal_singleton(a=0.10)": -0.5032679738562091
+        },
+        {
+          "p_t": 0.9,
+          "answer_all": -3.901960784313726,
+          "refer_all": 0.0,
+          "confidence>=p_t": -3.07843137254902,
+          "conformal_singleton(a=0.10)": -0.6666666666666669
+        },
+        {
+          "p_t": 0.92,
+          "answer_all": -5.12745098039216,
+          "refer_all": 0.0,
+          "confidence>=p_t": -4.058823529411767,
+          "conformal_singleton(a=0.10)": -0.9117647058823536
+        },
+        {
+          "p_t": 0.94,
+          "answer_all": -7.169934640522868,
+          "refer_all": 0.0,
+          "confidence>=p_t": -5.385620915032674,
+          "conformal_singleton(a=0.10)": -1.3202614379084952
+        },
+        {
+          "p_t": 0.96,
+          "answer_all": -11.254901960784302,
+          "refer_all": 0.0,
+          "confidence>=p_t": -8.019607843137248,
+          "conformal_singleton(a=0.10)": -2.137254901960782
+        },
+        {
+          "p_t": 0.98,
+          "answer_all": -23.509803921568604,
+          "refer_all": 0.0,
+          "confidence>=p_t": -16.843137254901947,
+          "conformal_singleton(a=0.10)": -4.588235294117642
+        }
+      ]
+    },
+    "dca_summary": [
+      {
+        "policy": "confidence>=p_t",
+        "useful_from": null,
+        "useful_to": null,
+        "n_thresholds_useful": 0
+      },
+      {
+        "policy": "conformal_singleton(a=0.10)",
+        "useful_from": 0.5,
+        "useful_to": 0.68,
+        "n_thresholds_useful": 10
+      }
+    ],
+    "stability": [
+      {
+        "available": true,
+        "alpha": 0.05,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.06980392156862746,
+        "decision_flip_rate_sd": 0.06610606276299756,
+        "mean_pairwise_jaccard": 0.9310321350762526,
+        "coverage_by_rotation": {
+          "0": 0.9852941176470589,
+          "1": 0.9856862745098041,
+          "2": 0.9821568627450981,
+          "3": 0.9915686274509805
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.1,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.3305882352941177,
+        "decision_flip_rate_sd": 0.10486145452151403,
+        "mean_pairwise_jaccard": 0.7546623093681916,
+        "coverage_by_rotation": {
+          "0": 0.9215686274509802,
+          "1": 0.9347058823529412,
+          "2": 0.881372549019608,
+          "3": 0.9033333333333333
+        }
+      },
+      {
+        "available": true,
+        "alpha": 0.2,
+        "score": "lac",
+        "n_rotations": 4,
+        "n_items": 102,
+        "n_splits": 100,
+        "decision_flip_rate": 0.5423529411764707,
+        "decision_flip_rate_sd": 0.06731061546478657,
+        "mean_pairwise_jaccard": 0.7134586056644879,
+        "coverage_by_rotation": {
+          "0": 0.8303921568627451,
+          "1": 0.8550980392156863,
+          "2": 0.8127450980392156,
+          "3": 0.7456862745098038
+        }
+      }
+    ]
+  }
+]
