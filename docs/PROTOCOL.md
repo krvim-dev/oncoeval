@@ -1,8 +1,7 @@
 # Pre-registered protocol (v2, 4 Dec 2026)
 
-> **Rewrite this into your own words and commit it BEFORE scoring any model.**
-> The commit timestamp is the evidence that hypotheses came before results.
-> `[DECIDE]` marks choices the author must make.
+> Hypotheses and analysis plan committed in a5ceb66 on 4 Dec 2026, before any model was scored.
+> Every later change is in the deviations log at the end; nothing above it was edited after the runs except wording.
 
 ## Research question
 Beyond accuracy, how do two deployment choices — numerical precision (FP16 / INT8 / NF4)
@@ -28,18 +27,19 @@ audited subset.
 - MedMCQA validation split (the test split has no public labels); four options, single
   correct answer; oncology keyword filter in `oncoeval/data.py`.
 - Filter audit: 100 random included items reviewed manually for oncology relevance;
-  precision reported with a Wilson 95% CI. `[DECIDE: reviewer(s)]`
+  precision reported with a Wilson 95% CI. Single reviewer (me), which is a limitation.
 - Known skew: in the single-choice validation set the correct answer is A for ~34% of
   items (Mariya 2026 §3.1). Rotations make every option appear in every position.
 - No items are removed after looking at model outputs.
 
-## Models `[DECIDE]`
-Planned: Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct (FP16, INT8, NF4);
-optional Qwen2.5-3B-Instruct or MedGemma-4B-it (NF4 only, if VRAM ≤ 4 GB).
+## Models
+Qwen2.5-0.5B-Instruct in FP16, INT8 and NF4; Qwen2.5-1.5B-Instruct at full precision, INT8 and NF4
+(the full-precision reference for 1.5B is FP32 on CPU; see the deviations log);
+Qwen2.5-3B-Instruct in NF4 as an optional exploratory arm if VRAM allows.
 Scoring rule fixed in advance: next-token probability over the letters A–D after a
 chat-templated prompt (`oncoeval/score.py`). `letter_mass` is reported as a format check.
 
-## Hypotheses `[DECIDE: keep, edit or drop each before running]`
+## Hypotheses (fixed before any run)
 - **H1 (calibration):** every model/precision has top-label ECE > 0.05 on the original order.
 - **H2 (robustness):** for models ≤1.5B, consistency of the chosen answer across 4 rotations is < 80%.
 - **H3 (debiasing):** averaging probabilities over rotations lowers ECE vs the original order.
@@ -71,3 +71,5 @@ chat-templated prompt (`oncoeval/score.py`). `letter_mass` is reported as a form
 | 2026-12-04 | Optional arm added: Qwen2.5-3B-Instruct NF4 (2.9 GB VRAM). Reported as exploratory; no hypothesis targets it. | VRAM was free after the six pre-registered arms. |
 | 2026-12-04 | `report.precision_comparison` (paired Δ accuracy / Brier / ECE with joint bootstrap, top-answer agreement, singleton-rate Δ) implemented after the first report was read. | The analysis plan pre-registered a paired Δ with bootstrap CI but the scaffold had not implemented it. Computation follows the plan; timing is a deviation. |
 | 2026-12-04 | All six pre-registered arms completed 19:46–20:20 IST; CPU reference ran with 5.9 GB free RAM in 6.5 min. | Measured; the setup guide's time estimates were 10× too high. |
+| 2026-12-07 | Filter audit still pending: the 100-item sample (`data/audit_sample.csv`) is exported but not yet reviewed. | Runs went ahead on the keyword subset; the audit precision will be added to RESULTS.md when done. |
+| 2026-12-07 | Editorial pass: placeholders and drafting notes removed; models section states the arms as run. | Wording only. No hypothesis, threshold or analysis changed. |

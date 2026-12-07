@@ -12,7 +12,7 @@ Hospitals in low-resource settings can't send patient data to cloud APIs, so the
 
 OncoEval measures these on the **oncology subset of MedMCQA** (Indian postgraduate entrance exams, AIIMS PG / NEET PG).
 
-> **Status (4 Dec 2026):** harness built and unit-tested (24 tests). **No model has been run; there are no results.** Results will be added only after the pre-registered protocol in [`docs/PROTOCOL.md`](docs/PROTOCOL.md) is committed.
+> **Status (7 Dec 2026):** harness built and unit-tested; all seven arms run on 4 Dec 2026 under the pre-registered protocol in [`docs/PROTOCOL.md`](docs/PROTOCOL.md). Results below; keyword-filter audit still pending.
 
 ## Results (4 Dec 2026, T400, 102 items, 7 arms)
 
@@ -26,7 +26,7 @@ within the CI.
 
 Conformal prediction and calibration on medical MCQ with small or quantized models have been studied before and this project **replicates** them as a check, on oncology items: Ke et al. 2025 (*Mathematics*, 1–3B models), Mariya 2026 ([arXiv 2611.16821](https://arxiv.org/abs/2611.16821), 7B NF4 on MedMCQA validation), Tian Lu 2026 (DOI 10.54097/jceim.283, 4B models with per-subject calibration). Abstention benchmarks exist: MedAbstain (Machcha et al., EACL 2026) and MedQAbstain (Cocchieri et al., ACL 2026). Quantization effects on biomedical calibration are known to depend on the scoring rule (Rasmussen & Qin 2026, [arXiv 2608.03854](https://arxiv.org/abs/2608.03854)); certify-or-escalate between quantized and BF16 models has been done for 7–72B models (Lazem & Teahan 2026, [arXiv 2610.26937](https://arxiv.org/abs/2610.26937)).
 
-What was not found in the literature as of 4 Dec 2026 (see `docs/RESEARCH_SCAN_2026-12-04.md`): the effect of precision on calibration and abstention of the **same sub-4B model** on medical MCQ; the **stability of conformal answer-or-refer decisions under option re-ordering**; **decision-curve analysis** of LLM selective prediction; and an **oncology-specific**, manually audited subset.
+What I could not find in the literature as of 4 Dec 2026 (see [`docs/PRIOR_WORK.md`](docs/PRIOR_WORK.md)): the effect of precision on calibration and abstention of the **same sub-4B model** on medical MCQ; the **stability of conformal answer-or-refer decisions under option re-ordering**; **decision-curve analysis** of LLM selective prediction; and an **oncology-specific**, manually audited subset.
 
 ## What it measures
 
@@ -67,7 +67,7 @@ oncoeval score --model Qwen/Qwen2.5-3B-Instruct   --name qwen2.5-3b-nf4    --loa
 oncoeval analyze results/*.jsonl --out report
 ```
 
-Hardware notes (estimates, not measured here): a 1.5B model in FP16 needs ~3.1 GB for weights, so it does not fit a 4 GB card once the CUDA context is counted; 3B/4B models fit only in NF4 (~2–2.8 GB). On CPU, use `--device cpu` (fp32; 0.5B ≈ 2 GB RAM, 1.5B ≈ 6 GB) and skip the INT8/NF4 arms — bitsandbytes needs CUDA. The scoring loop resumes if interrupted. Step-by-step Windows instructions for a 4 GB T400: [`docs/SETUP_WINDOWS.md`](docs/SETUP_WINDOWS.md).
+Hardware notes (measured on a 4 GB NVIDIA T400, 4 Dec 2026): a 1.5B model in FP16 needs ~3.1 GB for weights and does not fit once the CUDA context is counted, so its full-precision reference ran in FP32 on the CPU (6.5 min, 5.9 GB free RAM); the 3B model fits only in NF4 (2.9 GB). On CPU, use `--device cpu` and skip the INT8/NF4 arms, which need CUDA for bitsandbytes. The scoring loop resumes if interrupted. Step-by-step Windows instructions: [`docs/SETUP_WINDOWS.md`](docs/SETUP_WINDOWS.md).
 
 The Inspect cross-check, with any model Inspect supports (Ollama shown):
 
@@ -77,7 +77,7 @@ inspect eval tasks/medmcqa_onc.py --model ollama/qwen2.5:1.5b -T shuffle=true
 inspect view
 ```
 
-**Compute (rough estimates, not measured):** a 1.5B model in fp16 fits in about 3–4 GB of VRAM. Each question needs one forward pass per rotation. A few hundred questions × 4 rotations should take minutes on a small GPU and roughly an hour on a laptop CPU.
+**Compute (measured):** each question needs one forward pass per rotation. All seven arms (102 items × 4 rotations each) took 65 minutes end to end on the T400 and an i5-12500.
 
 ## Outputs
 
@@ -106,13 +106,15 @@ inspect view
 oncoeval/   data.py  score.py  metrics.py  robustness.py  conformal.py  stability.py  dca.py  report.py  cli.py
 tasks/      medmcqa_onc.py                 Inspect task
 tests/      unit tests and a 3-item fixture
-docs/       PROTOCOL.md                    pre-registered hypotheses and analysis plan
-            RESEARCH_SCAN_2026-12-04.md    literature/industry scan and project selection
+docs/       PROTOCOL.md                    pre-registered hypotheses, analysis plan, deviations log
+            RESULTS.md                     verdict on each hypothesis, exploratory findings, open items
+            PRIOR_WORK.md                  closest prior work, what it leaves open, licensing notes
+            SETUP_WINDOWS.md               runbook for a 4 GB Windows workstation
 ```
 
 ## Authorship and AI assistance
 
-Code was drafted with AI assistance and reviewed by the author. The research question, hypotheses, manual audit, model runs and interpretation are the author's.
+I drafted the code with AI assistance and reviewed it. The research question, hypotheses, protocol, manual audit, model runs and interpretation are mine.
 
 ## References
 

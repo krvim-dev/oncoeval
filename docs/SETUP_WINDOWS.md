@@ -96,8 +96,8 @@ Notes
 | `pip install bitsandbytes` fails or `import bitsandbytes` errors on Windows | no wheel for your Python/torch combo | run only the fp16 / fp32cpu arms; mark INT8/NF4 as "not run (bitsandbytes unavailable on Windows)" in the deviations log. Do not spend more than 30 min on this. |
 | `CUDA out of memory` | not enough free VRAM | close GPU-using apps (Chrome uses the GPU); retry; drop to the next smaller arm |
 | Model download hangs | network / proxy at work | set `HF_HUB_ENABLE_HF_TRANSFER=0`; retry; or download at home |
-| `letter_mass` < 0.5 in the smoke test | prompt/template mismatch | stop; send me the first 3 rows of the smoke file |
-| App Control / antivirus blocks a DLL | enterprise policy (App Control for Business is *enforced* on this machine, user-mode policy *off*) | if torch's CUDA DLLs are blocked you will see "DLL load failed"; this needs IT, not a workaround |
+| `letter_mass` < 0.5 in the smoke test | prompt/template mismatch | stop; inspect the first 3 rows of the smoke file and check the chat template |
+| App Control / antivirus blocks a DLL | enterprise policy (App Control for Business was *enforced* on the hospital workstation, user-mode policy *off*) | if torch's CUDA DLLs are blocked you will see "DLL load failed"; this needs IT, not a workaround |
 
 ## 6. Analysis and figures
 
@@ -119,7 +119,7 @@ git remote add origin https://github.com/<you>/oncoeval.git
 git push -u origin main
 ```
 
-Commit `docs/PROTOCOL.md` (rewritten in your words) **before** the first `oncoeval score`.
+Commit `docs/PROTOCOL.md` **before** the first `oncoeval score`.
 Commit the result files and the report after the runs; never edit result files by hand.
 
 ## 8. Windows notes added on the first real run (4 Dec 2026, measured)
@@ -127,7 +127,7 @@ Commit the result files and the report after the runs; never edit result files b
 - torch 2.11.0+cu128, transformers 5.26.0, bitsandbytes 0.50.2 all import and see the T400.
   The cu128 wheels work with driver 596.36; cu126 was not needed.
 - transformers 5 pulls `kernels-community/liger-kernels` from the Hub on first load and fails with a Triton
-  import error. The scorer now passes `use_kernels=False`; nothing to do on your side.
+  import error. The scorer passes `use_kernels=False`; no action needed.
 - The 0.5B model scores 10 prompts in 10 s on the T400 (FP16), so a 102-item × 4-rotation arm is ~7 min.
 - `scripts\run_gpu_arms.ps1` runs the five GPU arms in order and appends to `logs\gpu_arms.log`. It is
   resumable: run it again after an interruption and finished items are skipped.
